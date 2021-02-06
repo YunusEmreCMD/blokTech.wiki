@@ -72,3 +72,9 @@ Werkzoekende die bij het bedrijf past kunnen bezichtigen, opslaan/liken.
 * In contact kunnen komen met de werkzoekende.
 * Meer informatie kunnen bezichtigen over de werkzoekende.
 
+
+
+# Wireframe
+
+Hier komt een foto van de wireframe
+
