@@ -5,6 +5,7 @@ Ik ben mijn huiswerk voor deze week begonnen door eerst alle theorie te lezen en
 Door behulp van de "Hello World" opdracht heb ik meer kennis opgedaan over Github en de werking ervan. Ik heb geëxperimenteerd met het maken van repositories en wiki pagina's.
 
 
+
 # Terminal
 
 Na alle theorie over Git en Github te hebben gelezen ben ik begonnen met het spelen in de Terminal. Ik heb hiervoor eerst de bijhorende theorie gelezen en de bijhorende video bekeken, als beginner vond ik het artikel en video erg waardevol en interessant. Ik heb in een notendop de basic commands geleerd, deze kennis kon ik weer gebruiken bij de "CLI interactive tutorial" opdracht.
@@ -18,3 +19,52 @@ Tot slot heb ik de opdracht succesvol afgerond, en kreeg ik de volgende code: **
 * [Move commando](https://devconnected.com/how-to-rename-a-directory-on-linux/#:~:text=To%20rename%20a%20directory%20on%20Linux%2C%20use%20the%20%E2%80%9Cmv%E2%80%9D,the%20destination%20for%20your%20directory.&text=To%20rename%20this%20directory%2C%20you,specify%20the%20two%20directory%20names.)
 * [Copy commando](https://www.youtube.com/watch?v=GKEGNdNIQrw&ab_channel=Liv4ITLiv4IT)
 * [Append commando](https://www.youtube.com/watch?v=NakmbGp6N5Q&ab_channel=DevTips)
+
+
+
+# Concept
+
+Ik noem mijn mijn concept "_hello_" **Hello** is een app waarbij werkzoekende en werkgevers elkaar kunnen vinden. Werkgevers stellen een project of baan openbaar (met daarin de bijhorende informatie over het project of de baan, eisen/wensen van het bedrijf en de werkzoeker waarnaar ze opzoek zijn.), waarop werkzoekende op kunnen reageren door het te liken, als het iets lijkt voor hen (grote kans van wel, want ze geven in de app de kwaliteiten en competenties aan. De app matcht de werkzoeker met de werkgever, op basis van de wensen en eisen van beide partijen.
+
+## 5 Jobstories
+
+1. Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik projecten en werk te zien krijg die aansluiten aan mijn wensen.
+2. Wanneer ik de app gebruik, wil ik duidelijk zien wat het project of de baan precies inhoudt, zodat ik weet of het echt iets voor mij.
+3. Wanneer ik de app gebruik, wil ik makkelijk kunnen filteren naar projecten en banen, zodat ik precies kan vinden waarnaar ik opzoek ben.
+4. Wanneer ik een project of baan heb gevonden, wil ik makkelijk in contact kunnen komen met de opdrachtgever, zodat ik mijn interesse en motivatie kan toelichten.
+5. Wanneer ik niet actief ben in de app, wil ik (push) meldingen/notificaties ontvangen, zodat ik up-to-date gehouden wat betreft een match of bericht.
+
+
+## Requirement list
+
+### Werkzoekende moeten:
+
+Gegevens, voorkeuren en interesses kunnen aangeven in de app.
+* NAW gegevens invoeren
+* Foto uploaden
+* Voorkeuren project/baan invoeren
+* Kwaliteiten en competenties invoeren
+* Leeftijd invoeren
+
+Projecten/banen die bij ze passen kunnen bezichtigen, opslaan/liken.
+* Kunnen filteren op projecten/banen.
+* In contact kunnen komen met de opdrachtgever.
+* Meer informatie kunnen bezichtigen over het project of de baan.
+* Bedrijfsgegevens kunnen bekijken.
+
+
+
+### Werkgevers moeten:
+Gegevens, voorkeuren en interesses kunnen aangeven in de app.
+* Contact gegevens invoeren
+* Bedrijfsinformatie invoeren
+* Foto uploaden
+* Voorkeuren voor werkgevers invoeren
+* Benodigde kwaliteiten en competenties invoeren
+* Soort overeenkomst aangeven (full- parttime, freelance etc.)
+
+Werkzoekende die bij het bedrijf past kunnen bezichtigen, opslaan/liken.
+* Kunnen filteren op werkzoekende.
+* In contact kunnen komen met de werkzoekende.
+* Meer informatie kunnen bezichtigen over de werkzoekende.
+
