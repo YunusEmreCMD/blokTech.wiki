@@ -13,7 +13,7 @@ Ondanks dat ik de meeste commando's had geleerd die ik moest toepassen in de opd
 
 Tot slot heb ik de opdracht succesvol afgerond, en kreeg ik de volgende code: **WXVudXNFbXJlQ01ECg==**
 
-**Benaderde bronnen voor de opdracht:**
+### Benaderde bronnen voor de opdracht:
 
 [Move commando](https://devconnected.com/how-to-rename-a-directory-on-linux/#:~:text=To%20rename%20a%20directory%20on%20Linux%2C%20use%20the%20%E2%80%9Cmv%E2%80%9D,the%20destination%20for%20your%20directory.&text=To%20rename%20this%20directory%2C%20you,specify%20the%20two%20directory%20names.)
 
