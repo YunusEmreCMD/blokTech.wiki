@@ -28,11 +28,15 @@ Ik noem mijn mijn concept "_hello_" **Hello** is een app waarbij werkzoekende en
 
 ## 5 Jobstories
 
-1. Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik projecten en werk te zien krijg die aansluiten aan mijn wensen.
+1. Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik projecten en werk te zien krijg die aansluiten bij mijn wensen + het aanmaken van een profiel.
 2. Wanneer ik de app gebruik, wil ik duidelijk zien wat het project of de baan precies inhoudt, zodat ik weet of het echt iets voor mij.
 3. Wanneer ik de app gebruik, wil ik makkelijk kunnen filteren naar projecten en banen, zodat ik precies kan vinden waarnaar ik opzoek ben.
 4. Wanneer ik een project of baan heb gevonden, wil ik makkelijk in contact kunnen komen met de opdrachtgever, zodat ik mijn interesse en motivatie kan toelichten.
 5. Wanneer ik niet actief ben in de app, wil ik (push) meldingen/notificaties ontvangen, zodat ik up-to-date gehouden wat betreft een match of bericht.
+
+Voor de werkgever is projecten/banen in de jobstories inrelevant, hier geldt dan uiteraard "Werkzoekende" in plaats van projecten en banen.
+
+**Gekozen jobstory:** Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik projecten en werk te zien krijg die aansluiten bij mijn wensen + het aanmaken van een profiel.
 
 
 ## Requirement list
