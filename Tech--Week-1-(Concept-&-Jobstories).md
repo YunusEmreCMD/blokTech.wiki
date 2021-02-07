@@ -34,7 +34,7 @@ Ik noem mijn mijn concept "_hello_" **Hello** is een app waarbij werkzoekende en
 4. Wanneer ik een project of baan heb gevonden, wil ik makkelijk in contact kunnen komen met de opdrachtgever, zodat ik mijn interesse en motivatie kan toelichten.
 5. Wanneer ik niet actief ben in de app, wil ik (push) meldingen/notificaties ontvangen, zodat ik up-to-date gehouden wat betreft een match of bericht.
 
-Voor de werkgever is projecten/banen in de jobstories inrelevant, hier geldt dan uiteraard "Werkzoekende" in plaats van projecten en banen.
+_Voor de werkgevers worden projecten en banen in deze context/jobstories vervangen door "Werkzoekende"._
 
 **Gekozen jobstory:** Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik projecten en werk te zien krijg die aansluiten bij mijn wensen + het aanmaken van een profiel.
 
