@@ -76,7 +76,7 @@ Werkzoekende die bij het bedrijf past kunnen bezichtigen, opslaan/liken.
 
 # Wireframe
 
-Hier komt een foto van de wireframe
+Ik heb 3 schermen uitgewerkt. Bestaande uit een inlog scherm en een aanmelding proces. 
 
 ![Wireframe Concept](https://github.com/YunusEmreCMD/blokTech/blob/main/Wireframes-ProjectTech-04.png)
 
