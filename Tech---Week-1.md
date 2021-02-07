@@ -24,7 +24,7 @@ Tot slot heb ik de opdracht succesvol afgerond, en kreeg ik de volgende code: **
 
 # Concept
 
-Ik noem mijn mijn concept "_hello_" **Hello** is een app waarbij werkzoekende en werkgevers elkaar kunnen vinden. Werkgevers stellen een project of baan openbaar (met daarin de bijhorende informatie over het project of de baan, eisen/wensen van het bedrijf en de werkzoeker waarnaar ze opzoek zijn.), waarop werkzoekende op kunnen reageren door het te liken, als het iets lijkt voor hen (grote kans van wel, want ze geven in de app de kwaliteiten en competenties aan. De app matcht de werkzoeker met de werkgever, op basis van de wensen en eisen van beide partijen.
+Mijn concept is een app waarbij werkzoekende en werkgevers elkaar kunnen vinden. Werkgevers stellen een project of baan openbaar (met daarin de bijhorende informatie over het project of de baan, eisen/wensen van het bedrijf en de werkzoeker waarnaar ze opzoek zijn.), waarop werkzoekende op kunnen reageren door het te liken, als het iets lijkt voor hen (grote kans van wel, want ze geven in de app de kwaliteiten en competenties aan. De app matcht de werkzoeker met de werkgever, op basis van de wensen en eisen van beide partijen.
 
 ## 5 Jobstories
 
@@ -78,5 +78,5 @@ Werkzoekende die bij het bedrijf past kunnen bezichtigen, opslaan/liken.
 
 Hier komt een foto van de wireframe
 
-![niks](https://github.com/YunusEmreCMD/blokTech/blob/main/Wireframes-ProjectTech-04.png)
+![Wireframe Concept](https://github.com/YunusEmreCMD/blokTech/blob/main/Wireframes-ProjectTech-04.png)
 
