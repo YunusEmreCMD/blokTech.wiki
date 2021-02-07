@@ -78,5 +78,5 @@ Werkzoekende die bij het bedrijf past kunnen bezichtigen, opslaan/liken.
 
 Hier komt een foto van de wireframe
 
-
+![niks](https://github.com/YunusEmreCMD/blokTech/blob/main/Wireframes-ProjectTech-04.png)
 
