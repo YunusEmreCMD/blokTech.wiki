@@ -78,3 +78,5 @@ Werkzoekende die bij het bedrijf past kunnen bezichtigen, opslaan/liken.
 
 Hier komt een foto van de wireframe
 
+
+
