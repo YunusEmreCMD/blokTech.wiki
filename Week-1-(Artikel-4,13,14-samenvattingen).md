@@ -26,29 +26,19 @@ _Apparaat – Server – Document_
 ## HTML & Javascript
 Html staat voor Hypertext Markup Language, dit is een documentformaat dat wordt gebruikt voor webpagina’s. Bestaande uit tags, die de structuur van het document bepaald. Dit is een voorbeeld stukje:
 
-> < html >
-
->   < head >
-
->     < meta  charset = "utf-8" >
-
->     < title > Mijn startpagina </ title >
-
->   </ head >
-
->   < body >
-
->     < h1 > Mijn startpagina </ h1 > 
-
->     < p > Hallo, ik ben Marijn en dit is mijn homepage. </ p >
-
->     < p > Ik heb ook een boek geschreven! Lees het
-
->        < "http://eloquentjavascript.net" > hier </ a > . </ p > 
-
->   </ body >
-
-> </ html >
+`< html > 
+  < head > 
+    < meta  charset = "utf-8" > 
+    < title > Mijn startpagina </ title > 
+  </ head > 
+  < body > 
+    < h1 > Mijn startpagina </ h1 > 
+    < p > Hallo, ik ben Marijn en dit is mijn homepage. </ p > 
+    < p > Ik heb ook een boek geschreven! Lees het
+       < "http://eloquentjavascript.net" > hier </ a > . </ p > 
+  </ body > 
+</ html >
+`
 
 
 `<!doctype html>` Vertelt de browser de pagina te interpreteren als moderne HTML.
