@@ -16,26 +16,40 @@ Om deel uit te maken van het web moet het apparaat op internet zijn aangesloten 
 Elk document op het web wordt genoemd door een Uniform Resource Locator, of beter bekend als “URL”, die ziet er ongeveer zo uit:
 
 `  http://eloquentjavascript.net/13_browser.html `
+
  `| | | | `
+
  `protocol serverpad`
 
 Apparaten die met het internet zijn verbonden krijgt een IP-adres. Een nummer dat kan worden gebruikt om berichten naar andere apparaten te sturen (bijvoorbeeld: 149.210.142.219 of 2001:4860:4860::8888) Dit is hetzelfde als een domeinnaam.
-Apparaat – Server – Document
+
+_Apparaat – Server – Document_
 
 ## HTML & Javascript
 Html staat voor Hypertext Markup Language, dit is een documentformaat dat wordt gebruikt voor webpagina’s. Bestaande uit tags, die de structuur van het document bepaald. Dit is een voorbeeld stukje:
 
 `< html > `
+
   `< head > `
+
     `< meta  charset = "utf-8" > `
+
     `< title > Mijn startpagina </ title > `
+
   `</ head > `
+
   `< body > `
+
     `< h1 > Mijn startpagina </ h1 > `
+
     `< p > Hallo, ik ben Marijn en dit is mijn homepage. </ p > `
+
     `< p > Ik heb ook een boek geschreven! Lees het`
+
        `< "http://eloquentjavascript.net" > hier </ a > . </ p > `
+
   `</ body > `
+
 `</ html >`
  
 “<!doctype html>” Vertelt de browser de pagina te interpreteren als moderne HTML.
