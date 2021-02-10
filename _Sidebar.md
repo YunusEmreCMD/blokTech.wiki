@@ -7,3 +7,5 @@
 **Back-end**
 
 **Front-end**
+
+[https://github.com/YunusEmreCMD/blokTech/wiki/Week-1-(Artikel-4,13,14-samenvattingen)](Week 1 (Artikel-4,13,14-samenvattingen))
