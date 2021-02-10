@@ -51,9 +51,10 @@ Html staat voor Hypertext Markup Language, dit is een documentformaat dat wordt 
 > </ html >
 
 
-<!doctype html> Vertelt de browser de pagina te interpreteren als moderne HTML.
+`<!doctype html>` Vertelt de browser de pagina te interpreteren als moderne HTML.
+
 Tags: <p>, <h1>, <body>
-Een attribuut geeft de tag extra waarde mee: name = “value”
+Een attribuut geeft de tag extra waarde mee: name = value
 
 Door de HTML-tag <script> te gebruiken kan je Javascript in het document toevoegen.
 
