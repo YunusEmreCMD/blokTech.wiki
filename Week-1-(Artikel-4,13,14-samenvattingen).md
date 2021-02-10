@@ -16,9 +16,7 @@ Om deel uit te maken van het web moet het apparaat op internet zijn aangesloten 
 Elk document op het web wordt genoemd door een Uniform Resource Locator, of beter bekend als “URL”, die ziet er ongeveer zo uit:
 
 `  http://eloquentjavascript.net/13_browser.html `
-
  `| | | | `
-
  `protocol serverpad`
 
 Apparaten die met het internet zijn verbonden krijgt een IP-adres. Een nummer dat kan worden gebruikt om berichten naar andere apparaten te sturen (bijvoorbeeld: 149.210.142.219 of 2001:4860:4860::8888) Dit is hetzelfde als een domeinnaam.
