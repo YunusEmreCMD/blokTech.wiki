@@ -6,13 +6,19 @@ Getallen, Booleans en strings zijn de gegevens waaruit datastructuren zijn opgeb
 ### Datasets
 Verschillende soorten cijfers kunnen als “string” worden opgeslagen, maar dit is niet de juiste manier. Gelukkig biedt Javascript een gegevenstype dat specifiek bedoeld is voor het opslaan van reeksen waarde (dit kan alle soorten waarde zijn). Dit gegevenstype wordt een “array” genoemd, dit wordt geschreven als een lijst met waarden tussen vierkante haken, gescheiden door komma’s:
 
-`laat  listOfNumbers  = [ 2 , 3 , 5 , 7 , 11 ];`
-`console . log ( listOfNumbers [ 2 ]);`
-`// → 5 `
-`console . log ( listOfNumbers [ 0 ]);`
-`// → 2 `
-`console . log ( listOfNumbers [ 2  -  1 ]);`
-`// → 3`
+laat  listOfNumbers  = [ 2 , 3 , 5 , 7 , 11 ];
+
+console . log ( listOfNumbers [ 2 ]);
+
+// → 5 
+
+console . log ( listOfNumbers [ 0 ]);
+
+// → 2 
+
+console . log ( listOfNumbers [ 2  -  1 ]);
+
+// → 3
 
 Om de waarde uit een array te halen, gebruiken we vierkante haken met daarin de index (de positie van de waarde in de array). De eerste index van een array is 0 en niet 1. Het eerste element wordt dus als volgt opgehaald:
 
