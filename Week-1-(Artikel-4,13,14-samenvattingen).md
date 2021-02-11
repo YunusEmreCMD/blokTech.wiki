@@ -22,7 +22,7 @@ Verschillende soorten cijfers kunnen als “string” worden opgeslagen, maar di
 
 Om de waarde uit een array te halen, gebruiken we vierkante haken met daarin de index (de positie van de waarde in de array). De eerste index van een array is 0 en niet 1. Het eerste element wordt dus als volgt opgehaald:
 
-listOfNumbers[0]
+`listOfNumbers[0]`
 
 ### Properties
 Bijna alle Javascript-waarden hebben eigenschappen, “null” en “undefined” zijn uitzonderingen. Een voorbeeld is `myString.length` (om de lengte van de string uit te lezen). 
