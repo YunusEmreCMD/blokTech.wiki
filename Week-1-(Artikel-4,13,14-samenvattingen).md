@@ -135,7 +135,7 @@ De styling van een element kan aangepast worden met Javascript door “.style”
 
 > p.style.color = “red”;
 
-CSS staat voor Cascading Styling
+CSS staat voor Cascading Style Sheet
 
 Selecteren van elementen kan op de volgende manieren:
 
