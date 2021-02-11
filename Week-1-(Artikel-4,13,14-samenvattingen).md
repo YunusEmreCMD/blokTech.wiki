@@ -39,6 +39,7 @@ Programma’s dat gedownload kan worden via het internet kunnen gevaarlijk zijn,
 In de begin fase van het internet domineerde een browser, genaamd Mosaic. Daarna volgde Netscape en vervolgens Microsoft Internet Explorer. In deze tijd ontstond de “Browseroorlog”. Het was een moeilijke tijd voor de mensen die webpagina’s schreven, de browsers zaten vol met bugs.
 In het jaar 2000 kwam Mozilla Firefox, die veroverde de positie van Internet Explorer. Rond deze tijd kwam ook nog eens Google met Google Chrome en Apple met Safari. Later kwam Microsoft weer terug met een nieuwe versie, namelijk Microsoft Edge. Er was en is nog steeds een grote concurrentie in de browserwereld, vandaar de naam “Browseroorlog” destijds. 
 
+> 
 
 ## Artikel 14 ) The Document Object Model
 
@@ -47,6 +48,7 @@ Een datastructuur wordt een “Tree” genoemd, wanneer deze geen vertakkingen h
 Een typische Tree heeft verschillende knooppunten, bijvoorbeeld ID’s en Waarden. Knooppunten kunnen “children” hebben, hierbij zijn de ID’s “Leaves” of knooppunten zonder children.
 
 Een aantal Javascript eigenschappen:
+
 `nodeType, childNodes, firstChilden, lastChild, null, previousSiblingen, nextSibling, appendChild, insertBefore, replaceChild, document.createTextNode, Array.from, getAttribute`
 
 ### Indeling & styling
@@ -60,7 +62,8 @@ De styling van een element kan aangepast worden met Javascript door “.style”
 
 CSS staat voor Cascading Styling
 
-Selecteren van elementen kan op de volgende 2 manieren:
+Selecteren van elementen kan op de volgende manieren:
+
 `getElementByTagName, document.querySelector, Array.from`
 
 
