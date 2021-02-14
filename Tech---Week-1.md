@@ -36,7 +36,10 @@ Mijn concept is een app waarbij werkzoekende en werkgevers elkaar kunnen vinden.
 
 _Voor de werkgevers worden projecten en banen in deze context/jobstories vervangen door "Werkzoekende"._
 
-**Gekozen jobstory:** Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik projecten en werk te zien krijg die aansluiten bij mijn wensen + het aanmaken van een profiel.
+**Gekozen jobstory:** 
+~~Wanneer ik inlog in de app, wil ik mijn voorkeur en interesses aan- opgeven, zodat ik projecten en werk te zien krijg die aansluiten bij mijn wensen + het aanmaken van een profiel.~~
+
+Wanneer ik de app gebruik, wil ik makkelijk kunnen filteren naar projecten en banen, zodat ik precies kan vinden waarnaar ik opzoek ben.
 
 
 ## Requirement list
