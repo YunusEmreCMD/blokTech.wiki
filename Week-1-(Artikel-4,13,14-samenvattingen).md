@@ -99,7 +99,7 @@ _Apparaat – Server – Document_
 ## HTML & Javascript
 Html staat voor Hypertext Markup Language, dit is een documentformaat dat wordt gebruikt voor webpagina’s. Bestaande uit tags, die de structuur van het document bepaald. Dit is een voorbeeld stukje:
 
-[Code Screenshot](https://github.com/YunusEmreCMD/blokTech/blob/main/images/FED-Samenvatting-Code-Screenshot.PNG)
+![Code Screenshot](https://github.com/YunusEmreCMD/blokTech/blob/main/images/FED-Samenvatting-Code-Screenshot.PNG)
 
 `<!doctype html>` Vertelt de browser de pagina te interpreteren als moderne HTML.
 
