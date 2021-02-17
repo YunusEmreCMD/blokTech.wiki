@@ -4,7 +4,7 @@
 
 * [Javascript and the browser]()
 * [The Document Object Model]()
-* [Datastructure: Objects & Arrays]()
+* [Datastructure: Objects & Arrays](https://github.com/YunusEmreCMD/blokTech/wiki/Datastructure:-Objects-&-Arrays)
 * [HTTP & Forms]()
 
 **Configuration & Tools :wrench:**
