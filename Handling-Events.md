@@ -16,9 +16,9 @@ Om tegen te gaan dat beide acties worden uitgevoerd kan je stopPropagation gebru
 
 >   });
 
-Verschillende soorten events/clicks
+#### Verschillende soorten events/clicks
 
-Key events, pointer events, touch events, mouse clicks, mouse motion, scroll events, focus events, load events.
+`Key events`, `pointer events`, `touch events`, `mouse clicks`, `mouse motion`, `scroll events`, `focus events`, `load events`.
 
 
 ### Debouncing
