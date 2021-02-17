@@ -5,8 +5,11 @@ Hyper Tekst Transfer Protocol is het mechanisme dat de data opvraagt en aflevert
 Er zijn een aantal methodes die hierbij komen kijken, namelijk:
 
 `GET:` Het opvragen van een specifieke resource
+
 `DELETE:` Om een resource te verwijderen
+
 `PUT:` Om een resource te verplaatsen of creëren
+
 `POST:` Om informatie te versturen
 
 Een server reageert door een status code door te geven. Codes die beginnen met een: 
