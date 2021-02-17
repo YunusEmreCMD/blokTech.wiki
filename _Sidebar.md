@@ -1,13 +1,24 @@
-[HOME](https://github.com/YunusEmreCMD/blokTech/wiki)
+[HOMEPAGINA](https://github.com/YunusEmreCMD/blokTech/wiki)
 
-**Project Tech**
+**Leesvoer**
 
-* [Week 1 (Concept & Jobstories)](https://github.com/YunusEmreCMD/blokTech/wiki/Tech---Week-1)
+* [Network and internet]()
+* [Network and internet]()
+* [Network and internet]()
+* [Network and internet]()
+* [Network and internet]()
 
-**Back-end**
+**Configuratie / tools**
 
 * 
 
-**Front-end**
+**Onderzoek**
+
+* 
+
+**Concept**
 
 * [Week 1 (Artikel-4,13,14-samenvattingen)](https://github.com/YunusEmreCMD/blokTech/wiki/Week-1-(Artikel-4,13,14-samenvattingen))
+
+
+**Meta**
