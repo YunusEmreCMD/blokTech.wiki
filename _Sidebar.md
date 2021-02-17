@@ -42,4 +42,5 @@
 
 **Meta :bookmark_tabs:**
 
-* 
+* [Feedback]()
+* [Resources]()
