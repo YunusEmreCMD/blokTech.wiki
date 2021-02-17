@@ -1,4 +1,3 @@
-### Datastructure: Objects & Arrays
 Getallen, Booleans en strings zijn de gegevens waaruit datastructuren zijn opgebouwd. 
 
 ### Datasets
