@@ -1,23 +1,26 @@
 [HOMEPAGINA](https://github.com/YunusEmreCMD/blokTech/wiki)
 
-**Leesvoer**
+**Reading Food :pizza:**
 
 * [Javascript and the browser]()
 * [The Document Object Model]()
 * [Datastructure: Objects & Arrays]()
-* [HTTP and forms]()
+* [HTTP & Forms]()
 
-**Configuratie / tools**
-
-* 
-
-**Onderzoek**
+**Configuration & Tools :wrench:**
 
 * 
 
-**Concept**
+**Research :microscope:**
 
-* []()
+* 
+
+**Concept :crystal_ball:**
+
+* [Ideas & Concept]()
+* [Requirments]()
+* [Designing & Styling]()
+* [Prototype]()
 
 
-**Meta**
+**Meta :bookmark_tabs:**
