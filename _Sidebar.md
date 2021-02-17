@@ -22,7 +22,9 @@
 
 **Research :microscope:**
 
-* [Terminal](d)
+* Git
+* Github
+* [Terminal](https://github.com/YunusEmreCMD/blokTech/wiki/Terminal)
 
 
 ***
