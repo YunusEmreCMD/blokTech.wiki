@@ -7,13 +7,25 @@
 * [Datastructure: Objects & Arrays](https://github.com/YunusEmreCMD/blokTech/wiki/Datastructure:-Objects-&-Arrays)
 * [HTTP & Forms]()
 
+
+***
+
+
 **Configuration & Tools :wrench:**
 
 * 
 
+
+***
+
+
 **Research :microscope:**
 
 * 
+
+
+***
+
 
 **Concept :crystal_ball:**
 
@@ -21,6 +33,9 @@
 * [Requirments](https://github.com/YunusEmreCMD/blokTech/wiki/Requirement-list)
 * [Designing & Styling]()
 * [Wireframes & Prototype](https://github.com/YunusEmreCMD/blokTech/wiki/Wireframes-&-Prototype)
+
+
+***
 
 
 **Meta :bookmark_tabs:**
