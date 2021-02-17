@@ -17,10 +17,10 @@
 
 **Concept :crystal_ball:**
 
-* [Ideas & Concept]()
-* [Requirments]()
+* [Ideas & Concept](https://github.com/YunusEmreCMD/blokTech/wiki/Ideas-&-Concept)
+* [Requirments](https://github.com/YunusEmreCMD/blokTech/wiki/Requirement-list)
 * [Designing & Styling]()
-* [Prototype]()
+* [Wireframes & Prototype](https://github.com/YunusEmreCMD/blokTech/wiki/Wireframes-&-Prototype)
 
 
 **Meta :bookmark_tabs:**
