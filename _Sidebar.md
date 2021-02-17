@@ -22,7 +22,7 @@
 
 **Research :microscope:**
 
-* 
+* [Terminal](d)
 
 
 ***
