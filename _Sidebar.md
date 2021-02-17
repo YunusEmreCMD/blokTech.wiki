@@ -14,7 +14,8 @@
 
 **Configuration & Tools :wrench:**
 
-* 
+* [Git]()
+* [Github]()
 
 
 ***
@@ -22,8 +23,6 @@
 
 **Research :microscope:**
 
-* [Git]()
-* [Github]()
 * [Terminal](https://github.com/YunusEmreCMD/blokTech/wiki/Terminal)
 
 
