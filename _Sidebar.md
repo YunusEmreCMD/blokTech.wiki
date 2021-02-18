@@ -51,4 +51,4 @@
 
 **Front-end R. :muscle: ~~spier~~**
 
-* [Code Plan](https://github.com/YunusEmreCMD/blokTech/wiki/Codeplan)
+* [Codeplan](https://github.com/YunusEmreCMD/blokTech/wiki/Codeplan)
