@@ -49,6 +49,6 @@
 ***
 
 
-**R.Spier special :muscle: **
+**Front-end (R.Spier special) :muscle:**
 
-* [Concept uitleg]()
+* [Code Plan]()
