@@ -49,6 +49,6 @@
 ***
 
 
-**Front-end ~~R. :muscle: ~~spier~~**
+**Front-end R. :muscle: ~~spier~~**
 
 * [Code Plan]()
