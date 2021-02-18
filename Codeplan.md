@@ -6,7 +6,7 @@ Ik had al direct een idee in mijn hoofd, op welke manier ik het wou aanpakken. I
 
 ### CSS
 
-Omdat het een mobiele applicatie is, heb ik er met CSS ervoor gezorgd dat wanneer de applicatie niet op een mobiel formaat wordt bekeken je de applicatie niet kan bekijken. Er staat "Bekijk op mobiel formaat". Verder heb ik met CSS ervoor gezorgd dat de filter-overlay niet te zien is en van boven naar beneden kan glijden, wanneer er op de filter knop gedrukt wordt.
+Omdat het een mobiele applicatie is, heb ik er met CSS ervoor gezorgd dat wanneer de applicatie niet op een mobiel formaat wordt bekeken je de applicatie niet kan bekijken. Er staat "Bekijk op mobiel formaat" (Media query). Verder heb ik met CSS ervoor gezorgd dat de filter-overlay niet te zien is en van boven naar beneden kan glijden, wanneer er op de filter knop gedrukt wordt.
 
 Het verbergen van de filter-overlay aan de bovenzijde van het scherm heb ik gedaan door het element een `position: absolute;` te geven met daarbij 
 `top: 0;`, `right: 0;`, `left: 0;`. Zodat de overlay op de volledige breedte wordt weergegeven. Het verbergen deed ik met `transform: translateY(-100%);`, met javascript ga ik ervoor zorgen dat de filter-overlay naar beneden glijdt, wanneer je op de filter knop klikt. Dit gaat met een transitie: `transition: 1s;`, `transition-timing-function: ease-out;`.
