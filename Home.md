@@ -26,4 +26,15 @@ Ik maak een variabele aan voor de filter knop, hier koppel ik een functie aan di
 
 > }
 
+
+#### Functionaliteiten
+
+* Filteren door te zoeken naar branche, functie en/of bedrijf
+* Filteren d.m.v. checkboxes
+* Filteren d.m.v. radio-buttons
+
+
+
+***
+
 :lollipop: https://yunusemrecmd.github.io/blokTech/
