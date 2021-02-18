@@ -44,3 +44,11 @@
 
 * [Feedback]()
 * [Resources]()
+
+
+***
+
+
+**R.Spier special :muscle: **
+
+* [Concept uitleg]()
