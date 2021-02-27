@@ -8,13 +8,13 @@ Formatters zijn extensies die je code opmaken of opschonen als het ware, het kli
 
 Wat ook cool is dat je deze extensie kan toepassen via je console, dat gaat op de volgende manier:
 
-ESlint installeren: > npm install eslint --save-dev
+> **ESlint installeren: **npm install eslint --save-dev
 
-> Document configureren: npx eslint --init
+> **Document configureren:** npx eslint --init
 
-> ESlint toepassen: npx eslint yourfile.js
+> **ESlint toepassen:** npx eslint yourfile.js
 
-> Document opmaken(fixen): npx eslint yourfile.js --fix
+> **Document opmaken(fixen):** npx eslint yourfile.js --fix
 
 Omdat ESLint al een ingebouwde formatter heeft die het document opmaakt, hoef je hiernaast niet extra een extensie te installeren als “prettier”.
 Ik vind ESLint en Prettier persoonlijk echt een goede en handige extensie, het helpt je echt goed op weg en neemt bepaalde taken op zich en laat zien waar je fout zit.
