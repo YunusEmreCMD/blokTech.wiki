@@ -8,7 +8,7 @@ Formatters zijn extensies die je code opmaken of opschonen als het ware, het kli
 
 Wat ook cool is dat je deze extensie kan toepassen via je console, dat gaat op de volgende manier:
 
-> **ESlint installeren: **npm install eslint --save-dev
+> **ESlint installeren:** npm install eslint --save-dev
 
 > **Document configureren:** npx eslint --init
 
