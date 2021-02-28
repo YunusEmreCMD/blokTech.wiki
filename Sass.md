@@ -37,3 +37,14 @@ Je kunt je code nesten, dit zorgt ervoor dat je niet de heletijd dezelfde code o
 >   }
 
 > }
+
+
+`section {`
+
+ `div {`
+
+ `}`
+  `h2 {`
+
+  `}`
+`}`
