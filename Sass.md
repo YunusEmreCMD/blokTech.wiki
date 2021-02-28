@@ -39,12 +39,14 @@ Je kunt je code nesten, dit zorgt ervoor dat je niet de heletijd dezelfde code o
 > }
 
 
-`section {
+#### Verschillende styling combineren
+Je kunt met Sass verschillende styling documenten aanmaken en deze aan elkaar koppelen door @import te gebruiken. Dit is erg handig als je bijvoorbeeld 1 heel lang document hebt met styling. Je kunt dan voor elk onderdeel van je website, bijvoorbeeld de header, de main content, footer etc. een aparte .scss document aanmaken en deze koppelen aan elkaar. Je kunt ook een aparte document aanmaken voor al je variabelen.
 
- div {
+#### @mixins ()
+Mixins zijn een soort functies in Sass, een soort shortcut van (lange) regels code. Denk bijvoorbeeld aan het centreren van content met display flex. Hierbij komen meerdere regels code bij kijken, als `jusitify-content`, `align-items` etc. Je kan hiervan een mixin maken, deze mixin kan je toepassen op elke plek in je code door @include _"mixinNaam"_ te gebruiken in je code.
 
- }
-  h2 {
+Mixins kunnen ook een variabele tot zich nemen, je kunt de code in de mixin dan overrulen.
 
-  }
-}`
+
+#### @extend
+Met @extend kun je lange regels overnemen van elementen en deze toepassen bij een ander element.
