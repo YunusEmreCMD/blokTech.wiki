@@ -4,9 +4,26 @@ Naar aanleiding van project Tech heb ik onderzoek gedaan naar Syntactically awes
 
 Zoals ik al zei is Sass veel uitgebreider dan Css, hier op een rij wat je kan doen met Sass, wat niet mogelijk is met CSS:
 
-* Je kunt variables maken, dit is erg handig. Je kunt bijvoorbeeld een variabele aanmaken voor de tekstkleur door een dollarteken "$" te gebruiken. Deze variabele kan je dan steeds toepassen. Stel je zou in de toekomst de tekstkleur willen aanpassen, dan hoef je alleen maar de de kleur in de variabele aan te passen.
+#### Variables maken
+Door een dollar teken "$" te gebruiken kun je bijvoorbeeld een variabele aanmaken voor de tekstkleur. Deze variabele kan je dan steeds toepassen. Stel je zou in de toekomst de tekstkleur willen aanpassen, dan hoef je alleen maar de de kleur in de variabele aan te passen.
 
-* Je kunt code nesten, dit zorgt ervoor dat je niet de heletijd dezelfde code opnieuw hoeft te schrijven, en daarnaast vind ik het ook nog eens overzichtelijker.
+#### Code nesten 
+Je kunt je code nesten, dit zorgt ervoor dat je niet de heletijd dezelfde code opnieuw hoeft te schrijven, en daarnaast vind ik het ook nog eens overzichtelijker. Je nest als het waren de verschillende (html)elementen in elkaar, in plaats van uit en door elkaar. Hieronder het verschil tussen CSS en Sass:
 
-Voordat je kan beginnen met het werken/schrijven van Sass, moet je deze code eerst omzetten naar CSS
+##### CSS
 
+> section {
+> }
+> section div {
+> }
+> section div h2{
+> }
+
+##### Sass
+
+> section {
+>  div {
+>  }
+>   h2 {
+>   }
+> }
