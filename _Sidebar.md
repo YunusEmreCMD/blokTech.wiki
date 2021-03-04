@@ -16,6 +16,7 @@
 **Configuration & Tools :wrench:**
 
 * Git & Github
+* Progressive Enhancement
 * Template Engines
 * [The World Of Development Tooling](https://github.com/YunusEmreCMD/blokTech/wiki/The-world-of-development-tooling)
 * [Linters & Formatters](https://github.com/YunusEmreCMD/blokTech/wiki/Linters-&-Formatters)
