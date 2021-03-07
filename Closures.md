@@ -35,3 +35,8 @@ var add10 = makeAdder(10);
 
 console.log(add5(2));  // 7
 console.log(add10(2)); // 12
+
+
+### Bronnen
+
+Web Dev Simplified. (2019, 3 december). Learn Closures In 7 Minutes [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?[v=3a0I8ICR1Vg&ab_channel=WebDevSimplified](v=3a0I8ICR1Vg&ab_channel=WebDevSimplified)
