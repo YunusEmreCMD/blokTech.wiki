@@ -7,9 +7,13 @@ Hoisting heeft te maken met hoe en wanneer je variables kan aanroepen en hoe ze 
 Een voorbeeld van hoe we functies declareren:
 
 `Function Test() {`
+
 	`var hallo = “Hello World”;`
+
 	`Console.log(hallo);`
+
 `}`
+
 `Test();`
 
 Maar dit werkt ook
