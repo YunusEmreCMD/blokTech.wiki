@@ -47,6 +47,11 @@
 ***
 
 
+**Front-end :space_invader:**
+
+* [Codeplan](https://github.com/YunusEmreCMD/blokTech/wiki/Codeplan)
+
+
 **Meta :bookmark_tabs:**
 
 * Feedback
@@ -54,8 +59,3 @@
 
 
 ***
-
-
-**Front-end :space_invader:**
-
-* [Codeplan](https://github.com/YunusEmreCMD/blokTech/wiki/Codeplan)
