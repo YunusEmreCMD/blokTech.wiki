@@ -4,7 +4,7 @@ Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een 
 Dit betekent dat we functies of een variabele kan gebruiken voordat deze gedeclareerd zijn. Met andere woorden: een functie of een variabele kan gedeclareerd worden nadat deze al is gebruikt.
 Hoisting heeft te maken met hoe en wanneer je variables kan aanroepen en hoe ze gedeclareerd worden. Normaal declareerd je een variabele om deze te gebruiken en roep je functies aan nadat je de functie hebt geschreven, maar met hoisting kan dit dus ook andersom.
 
-Een voorbeeld van hoe we functies declareren:
+Een voorbeeld van hoe we normaal functies declareren:
 
 ```js
 Function Test() {
