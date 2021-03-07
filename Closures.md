@@ -8,8 +8,6 @@ Een closure kan ik in 3 scopes gedefinieerd worden.
 
 Wat ook goed is om te weten is dat de variabele in de functie de laatste versie van de variabele aanhoudt, ondanks dat deze uit en na de functie is beschreven.
 
-Hier een voorbeeld code:
-
 ```js
 let myName = ‘Rob’
 function printName() {
@@ -23,9 +21,7 @@ Maar dit is niet echt waar closures voor gebruikt worden en bekend om staan. Clo
 
 Alles uit een functie kan gebruikt worden in een functie. Alle functies en variabele hebben als het ware beide toegang tot alles. Zelfs als een functie om een andere functie heen helemaal is uitgevoerd.
 
-
-
-Een voorbeeld van closure
+Voorbeeld code:
 
 ```js
 function makeAdder(x) {
@@ -39,4 +35,3 @@ var add10 = makeAdder(10);
 
 console.log(add5(2));  // 7
 console.log(add10(2)); // 12
-``` 
