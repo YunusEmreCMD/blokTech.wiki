@@ -1,5 +1,7 @@
 [HOMEPAGINA](https://github.com/YunusEmreCMD/blokTech/wiki)
 
+***
+
 **Understanding :brain:**
 
 * [Javascript and the browser](https://github.com/YunusEmreCMD/blokTech/wiki/Javascript-and-the-browser)
@@ -54,10 +56,10 @@ Front-end
 * [Codeplan](https://github.com/YunusEmreCMD/blokTech/wiki/Codeplan)
 
 
+***
+
+
 **Meta :bookmark_tabs:**
 
 * Feedback
 * Resources
-
-
-***
