@@ -8,8 +8,10 @@
 * [Handling events](https://github.com/YunusEmreCMD/blokTech/wiki/Handling-Events)
 * [HTTP & Forms](https://github.com/YunusEmreCMD/blokTech/wiki/HTTP-&-Forms)
 * [Higher Order Functions](https://github.com/YunusEmreCMD/blokTech/wiki/Higher-Order-functions)
-* [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
-* [Closures]()
+
+Front-end
+- [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
+- [Closures]()
 
 
 ***
