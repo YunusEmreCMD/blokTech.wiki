@@ -49,7 +49,7 @@ Front-end
 ***
 
 
-**Front-end :space_invader:**
+**Front-end :dart:**
 
 * [Codeplan](https://github.com/YunusEmreCMD/blokTech/wiki/Codeplan)
 
