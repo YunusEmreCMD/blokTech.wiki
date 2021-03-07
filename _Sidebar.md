@@ -11,7 +11,7 @@
 
 Front-end
 * [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
-* [Closures]()
+* [Closures](https://github.com/YunusEmreCMD/blokTech/wiki/Closures)
 
 
 ***
