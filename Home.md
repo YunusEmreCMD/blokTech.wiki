@@ -15,19 +15,19 @@
 ## Hoe te installeren
 
 Stap 1. Clone deze reposotiry
-```console
+```
 git clone https://github.com/YunusEmreCMD/blokTech.git
 ```
 Stap 2. Navigeer naar de zojuist geclonde reposotiry *Let op hoofdletters*
-```ps
+```
 cd blokTech/
 ```
 Stap 3. Installeer de npm (Node package manager)
-```sh
+```
 npm install
 ```
 Stap 4. Start npm (Node package manager)
-```console
+```
 start npm
 ```
 
