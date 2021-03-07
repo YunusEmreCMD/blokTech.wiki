@@ -26,3 +26,7 @@ Function Test() {
 ```
 
 De reden dat dit werkt is, omdat variabelen en functies worden gehoist op de hoogste niveau / aan de bovenkant van de scope.  Een functie als een variabele wordt niet gehoist, dus dat zou niet werken op deze manier.
+
+## Gebruikte bronnen
+
+[5-Minute Web Dev. (2018, 29 januari). Hoisting in JavaScript Explained in (About) 5 Minutes [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=AplVrrwY1TI&ab_channel=5-MinuteWebDev](https://www.youtube.com/watch?v=AplVrrwY1TI&ab_channel=5-MinuteWebDev)
