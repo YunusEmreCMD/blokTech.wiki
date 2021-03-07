@@ -16,15 +16,13 @@ Test();
 
 Maar dit werkt ook
 
+```js
 Test();
 Function Test() {
 	hallo = “Hello World!”;
 	var hallo;
 	Console.log(hallo);
 }
-De reden dat dit werkt is, omdat variabelen en functies worden gehoist op de hoogste niveau / aan de bovenkant van de scope.  Een functie als een variabele wordt niet gehoist, dus dat zou niet werken op deze manier.
-
-
-```js
-npm install
 ```
+
+De reden dat dit werkt is, omdat variabelen en functies worden gehoist op de hoogste niveau / aan de bovenkant van de scope.  Een functie als een variabele wordt niet gehoist, dus dat zou niet werken op deze manier.
