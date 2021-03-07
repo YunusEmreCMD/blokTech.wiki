@@ -1,7 +1,5 @@
 [HOMEPAGINA](https://github.com/YunusEmreCMD/blokTech/wiki)
 
-***
-
 **Understanding :brain:**
 
 * [Javascript and the browser](https://github.com/YunusEmreCMD/blokTech/wiki/Javascript-and-the-browser)
