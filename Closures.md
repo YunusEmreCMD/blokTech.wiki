@@ -37,6 +37,8 @@ console.log(add5(2));  // 7
 console.log(add10(2)); // 12
 
 
+***
+
 ### Bronnen
 
 Closures - JavaScript | MDN. (2021, 19 februari). Geraadpleegd op 7 maart 2021, van [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
