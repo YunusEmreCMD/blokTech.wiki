@@ -32,7 +32,7 @@ variabele wordt niet gehoist, dus dat zou niet werken op deze manier.
 
 ### Gebruikte bronnen
 
-[Hoisting - Woordenlijst | MDN. (2019, 23 maart). Geraadpleegd op 7 maart 2021, van
-] (https://developer.mozilla.org/nl/docs/Glossary/Hoisting#technisch_voorbeeld)
+Hoisting - Woordenlijst | MDN. (2019, 23 maart). Geraadpleegd op 7 maart 2021, van
+[https://developer.mozilla.org/nl/docs/Glossary/Hoisting#technisch_voorbeeld](https://developer.mozilla.org/nl/docs/Glossary/Hoisting#technisch_voorbeeld)
 
 5-Minute Web Dev. (2018, 29 januari). Hoisting in JavaScript Explained in (About) 5 Minutes [Videobestand]. Geraadpleegd van [https://www.youtube.com/watch?v=AplVrrwY1TI&ab_channel=5-MinuteWebDev](https://www.youtube.com/watch?v=AplVrrwY1TI&ab_channel=5-MinuteWebDev)
