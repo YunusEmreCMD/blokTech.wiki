@@ -43,4 +43,4 @@ console.log(add10(2)); // 12
 
 Closures - JavaScript | MDN. (2021, 19 februari). Geraadpleegd op 7 maart 2021, van [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)
 
-Web Dev Simplified. (2019, 3 december). Learn Closures In 7 Minutes [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?[v=3a0I8ICR1Vg&ab_channel=WebDevSimplified](v=3a0I8ICR1Vg&ab_channel=WebDevSimplified)
+Web Dev Simplified. (2019, 3 december). Learn Closures In 7 Minutes [Videobestand]. Geraadpleegd van [https://www.youtube.com/watch?v=3a0I8ICR1Vg&ab_channel=WebDevSimplified](v=3a0I8ICR1Vg&ab_channel=WebDevSimplified)
