@@ -45,5 +45,6 @@ Github biedt ook een back-up van alle bestanden en mappen. Dus stel je hebt je c
 
 ## Bronnen
 
-https://git-scm.com/book/nl/v2/Aan-de-slag-Wat-is-Git%3F
-https://axxius.nl/kennisbank/automation-software-tools/wat-is-git-wat-is-github/
+[Git](https://git-scm.com/book/nl/v2/Aan-de-slag-Wat-is-Git%3F)
+
+[Github uitleg](https://axxius.nl/kennisbank/automation-software-tools/wat-is-git-wat-is-github/)
