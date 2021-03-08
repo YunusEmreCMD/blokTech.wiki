@@ -28,11 +28,11 @@ section div h2{
 ```css
 section {
 
-div {
- }
+  div {
+   }
 
-h2 {
- }
+  h2 {
+   }
 }
 ```
 
