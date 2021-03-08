@@ -12,7 +12,7 @@ Je kunt je code nesten, dit zorgt ervoor dat je niet de heletijd dezelfde code o
 
 ##### CSS
 
-```
+```css
 section {
 }
 section div {
