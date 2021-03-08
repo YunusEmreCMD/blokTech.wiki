@@ -35,6 +35,7 @@
 
 * [Terminal](https://github.com/YunusEmreCMD/blokTech/wiki/Terminal)
 * [Sass](https://github.com/YunusEmreCMD/blokTech/wiki/Sass)
+* Coding standards
 
 
 ***
