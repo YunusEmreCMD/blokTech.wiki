@@ -48,7 +48,23 @@ Als gevolg hiervan bevat linted-code waarschijnlijk minder bugs.
 
 Door deze eenvoudige fouten op te sporen voordat een handmatige codereview wordt uitgevoerd, wordt het herzien van de code ook effectiever, aangezien de recensent zich kan concentreren op complexere kwesties.
 
-Zie hier wat ESlint doet met de volgende regels code wanneer je ESlint je document laat fixen.
+
+### Formatters
+
+Formatters zijn extensies die je code opmaken of opschonen als het ware, het klinkt vrij onbeduidend, maar het is echt super chill naar mijn mening. Formatters, bijvoorbeeld Prettier maakt je code overzichtelijker niet alleen voor jezelf maar ook voor anderen. Door `Ctrl + Shift + P` te doen wordt je hele document gecheckt op onnodige spaties, of verkeerd geplaatste elementen, quotes etc. Dit maakt het document beter leesbaar. Je kan ook instellen, dat wanneer je het document opslaat, dat dan automatisch Prettier wordt toegepast.
+
+Wat ook cool is dat je deze extensie kan toepassen via je console, dat gaat op de volgende manier:
+
+> **ESlint installeren:** npm install eslint --save-dev
+
+> **Document configureren:** npx eslint --init
+
+> **ESlint toepassen:** npx eslint yourfile.js
+
+> **Document opmaken(fixen):** npx eslint yourfile.js --fix
+
+
+Zie hier wat Prettier doet met de volgende regels code wanneer je prettier je document laat fixen.
 
 ```js
 function hoi (    naam   ){
@@ -73,21 +89,6 @@ const array = ['singleQuote', 'doubleQuote'];
 ```
 
 Extra spacing wordt weggehaald, quotes worden recht getrokken, alles is nu single-quotes en `let` verandert in `const`.
-
-
-### Formatters
-
-Formatters zijn extensies die je code opmaken of opschonen als het ware, het klinkt vrij onbeduidend, maar het is echt super chill naar mijn mening. Formatters, bijvoorbeeld Prettier maakt je code overzichtelijker niet alleen voor jezelf maar ook voor anderen. Door `Ctrl + Shift + P` te doen wordt je hele document gecheckt op onnodige spaties, of verkeerd geplaatste elementen, quotes etc. Dit maakt het document beter leesbaar. Je kan ook instellen, dat wanneer je het document opslaat, dat dan automatisch Prettier wordt toegepast.
-
-Wat ook cool is dat je deze extensie kan toepassen via je console, dat gaat op de volgende manier:
-
-> **ESlint installeren:** npm install eslint --save-dev
-
-> **Document configureren:** npx eslint --init
-
-> **ESlint toepassen:** npx eslint yourfile.js
-
-> **Document opmaken(fixen):** npx eslint yourfile.js --fix
 
 Omdat ESLint al een ingebouwde formatter heeft die het document opmaakt, hoef je hiernaast niet extra een extensie te installeren als “prettier”.
 Ik vind ESLint en Prettier persoonlijk echt een goede en handige extensie, het helpt je echt goed op weg en neemt bepaalde taken op zich en laat zien waar je fout zit.
