@@ -16,7 +16,6 @@ Modified betekent dat je het bestand hebt gewijzigd maar dat je nog niet naar je
 Staged betekent dat je al hebt aangegeven dat de huidige versie van het aangepaste bestand in je volgende commit meegenomen moet worden.
 
 Een Git project kan dus bestaan uit een normale git directory, een git directory waarin gewerkt wordt (working tree) en een een wachtrij voor een commit (staging area).
-
  
 ## Git workflow
 
