@@ -6,7 +6,7 @@ Linters geven warnings en error weer in je code, dit is echt enorm, maar ook ech
 * JSHint . Wordt geladen met verstandige standaardinstellingen, maar biedt veel meer configuratie dan JSLint.
 * ESLint . Een extreem configureerbare linter die ook JSX ondersteunt en scripts automatisch kan opmaken om te passen bij uw favoriete code-opmaakstijl.
 
-## Welke linter moet je gebruiken? 
+### Welke linter moet je gebruiken? 
 ​
 Dit is geheel subjectief, maar ik gebruik momenteel ESlint
 
