@@ -9,7 +9,7 @@
 * [HTTP & Forms](https://github.com/YunusEmreCMD/blokTech/wiki/HTTP-&-Forms)
 * [Higher Order Functions](https://github.com/YunusEmreCMD/blokTech/wiki/Higher-Order-functions)
 
-Front-end
+### Front-end
 * [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
 * [Closures](https://github.com/YunusEmreCMD/blokTech/wiki/Closures)
 * Scope
