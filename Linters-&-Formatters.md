@@ -1,6 +1,30 @@
 ### Linters
 
-Linters geven warnings en error weer in je code, dit is echt enorm, maar ook echt enorm handig. ESLint is een voorbeeld van zo'n linter. ESLint zorgt ervoor dat je op de hoogte bent van je fouten en geeft aan hoe je deze kunt oplossen. Je kunt in de `.eslintrc` bepaalde rules aanmaken, hierin kun je aangeven waar de ESLint wel en niet op moeten letten met het geven van feedback of warning/error op je code, super handig!
+Linters geven warnings en error weer in je code, dit is echt enorm, maar ook echt enorm handig. Een aantal populaire Javascript linters zijn:
+
+* JSLint . Zeer eigenwijs en gebaseerd op Douglas Crockford's Javascript: The Good Parts , het laat niet veel configuratie toe.
+* JSHint . Wordt geladen met verstandige standaardinstellingen, maar biedt veel meer configuratie dan JSLint.
+* ESLint . Een extreem configureerbare linter die ook JSX ondersteunt en scripts automatisch kan opmaken om te passen bij uw favoriete code-opmaakstijl.
+
+## Welke linter moet je gebruiken? 
+​
+Dit is geheel subjectief, maar ik gebruik momenteel ESlint
+
+JSLint is super gemakkelijk om gewoon te gebruiken, maar biedt niet genoeg maatwerk voor mijn behoeften. ESLint daarentegen biedt te super veel maatwerk, die doet erg veel voor je, dat vind ik erg handig.
+
+JSHint biedt de perfecte mix van gemak en functionaliteit voor mijn behoeften. Dat gezegd hebbende, past een van de andere wellicht beter bij uw persoonlijke behoeften.
+
+ESLint is een voorbeeld van zo'n linter. ESLint zorgt ervoor dat je op de hoogte bent van je fouten en geeft aan hoe je deze kunt oplossen. Je kunt in de `.eslintrc` bepaalde rules aanmaken, hierin kun je aangeven waar de ESLint wel en niet op moeten letten met het geven van feedback of warning/error op je code, super handig!
+
+## Voordelen van linters
+
+Linters detecteren veelvoorkomende programmeerfouten en zorgen ze ervoor dat bepaalde best practices worden gevolgd. Door ze te gebruiken, kunne 
+verwarrende taalfuncties van JavaScript vermijd worden.
+
+Als gevolg hiervan bevat linted-code waarschijnlijk minder bugs.
+
+Door deze eenvoudige fouten op te sporen voordat een handmatige codereview wordt uitgevoerd, wordt het herzien van de code ook effectiever, aangezien de recensent zich kan concentreren op complexere kwesties.
+
 
 ### Formatters
 
