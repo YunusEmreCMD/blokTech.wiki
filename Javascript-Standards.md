@@ -5,6 +5,12 @@ In dit artikel ga ik het hebben over een aantal onderwerpen die belangrijk zijn 
 ## Variabele
 Gebruik betekenisvolle en uitspreekbare variabele namen.
 
+### fout
 ```js
 const yyyymmdstr = moment().format("YYYY/MM/DD");
+```
+
+### goed
+```js
+const currentDate = moment().format("YYYY/MM/DD");
 ```
