@@ -28,7 +28,7 @@ Een Git project kan dus bestaan uit een normale git directory, een git directory
 3. git commit -m "commentaar" (vaak geef je aan wat je hebt gewijzigd aan de bestanden)
 4. git push
 
-## Meest gebruikte Git commits van mij
+## Meest gebruikte Git commits door mij
 
 `git clone` <repo url> = Clonen van een git repo naar je lokale omgeving
 
