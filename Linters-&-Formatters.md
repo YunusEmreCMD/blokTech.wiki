@@ -25,7 +25,7 @@ Dit is een voorbeeld van een aantal rules die zijn opgesteld
     "prettier/prettier": [
       "error",
       {
-        "trailingComma": "es5",
+        "trailingComma": "es6",
         "singleQuote": true,
         "printWidth": 120,
         "tabWidth": 8,
@@ -34,6 +34,11 @@ Dit is een voorbeeld van een aantal rules die zijn opgesteld
   }
 }
 ```
+
+Voorbeeld van hoe errors eruit zien bij het gebruiken van ESlint
+
+![ESlint errors](https://github.com/YunusEmreCMD/blokTech/blob/main/images/eslint-errors.jpg)
+
 
 ### Voordelen van linters
 
