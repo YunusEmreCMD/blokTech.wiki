@@ -15,26 +15,26 @@ Je kunt je code nesten, dit zorgt ervoor dat je niet de heletijd dezelfde code o
 ```css
 section {
 }
+
 section div {
 }
+
 section div h2{
 }
 ```
 
 ##### Sass
 
-> section {
+```css
+section {
 
->  div {
+div {
+ }
 
->  }
-
->   h2 {
-
->   }
-
-> }
-
+h2 {
+ }
+}
+```
 
 #### Verschillende styling combineren
 Je kunt met Sass verschillende styling documenten aanmaken en deze aan elkaar koppelen door @import te gebruiken. Dit is erg handig als je bijvoorbeeld 1 heel lang document hebt met styling. Je kunt dan voor elk onderdeel van je website, bijvoorbeeld de header, de main content, footer etc. een aparte .scss document aanmaken en deze koppelen aan elkaar. Je kunt ook een aparte document aanmaken voor al je variabelen.
