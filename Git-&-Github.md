@@ -23,6 +23,8 @@ Een Git project kan dus bestaan uit een normale git directory, een git directory
 - Je staged een selectie van die wijzigingen die je in de volgende commit wilt hebben, dit voegt alleen die wijzigingen in de staging area toe.
 - Je maakt een commit, hierbij worden snapshots gemaakt van alle bestanden in de staging area en verzameld en deze worden voorgoed in je Git directory bewaard.
 
+![Git visuele uitleg werking](https://github.com/YunusEmreCMD/blokTech/blob/main/images/git-visual-uitleg-werking.png)
+
 1. git pull
 2. git add .
 3. git commit -m "commentaar" (vaak geef je aan wat je hebt gewijzigd aan de bestanden)
