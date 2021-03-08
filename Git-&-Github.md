@@ -19,9 +19,9 @@ Een Git project kan dus bestaan uit een normale git directory, een git directory
  
 ## Git workflow
 
-1. Je bewerkt bestanden in je working tree.
-2. Je staged een selectie van die wijzigingen die je in de volgende commit wilt hebben, dit voegt alleen die wijzigingen in de staging area toe.
-3. Je maakt een commit, hierbij worden snapshots gemaakt van alle bestanden in de staging area en verzameld en deze worden voorgoed in je Git directory bewaard.
+- Je bewerkt bestanden in je working tree.
+- Je staged een selectie van die wijzigingen die je in de volgende commit wilt hebben, dit voegt alleen die wijzigingen in de staging area toe.
+- Je maakt een commit, hierbij worden snapshots gemaakt van alle bestanden in de staging area en verzameld en deze worden voorgoed in je Git directory bewaard.
 
 1. git pull
 2. git add .
