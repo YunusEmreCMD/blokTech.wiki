@@ -19,7 +19,7 @@ Front-end
 ***
 
 
-**Configuration & Tools :wrench:**
+## Configuration & Tools :wrench:
 
 * Git & Github
 * Progressive Enhancement
