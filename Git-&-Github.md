@@ -42,3 +42,8 @@ Een Git project kan dus bestaan uit een normale git directory, een git directory
 Github is een website waarmee je Git repositories online kunt uploaden.  Een soort platform of verzamelplaats voor het plaatsen van broncodes, projecten en oplossingen voor uitdagingen.
 
 Github biedt ook een back-up van alle bestanden en mappen. Dus stel je hebt je code stuk gemaakt en je wilt terug naar je vorige versie dan is dat gemakkelijk te doen. Veel projecten op Github zijn open-source, dit geeft developers de mogelijkheid om samen software te ontwikkelen.
+
+## Bronnen
+
+https://git-scm.com/book/nl/v2/Aan-de-slag-Wat-is-Git%3F
+https://axxius.nl/kennisbank/automation-software-tools/wat-is-git-wat-is-github/
