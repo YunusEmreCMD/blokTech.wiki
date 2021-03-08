@@ -31,10 +31,15 @@ Een Git project kan dus bestaan uit een normale git directory, een git directory
 ## Meest gebruikte Git commits van mij
 
 `git clone` <repo url> = Clonen van een git repo naar je lokale omgeving
+
 `git pull` = Je vraagt de laatste versie op online
+
 `git status` = Bekijken welke bestanden zijn verwijderd, toegevoegd of gewijzigd
+
 `git add` . = Bestanden gereed maken voor commit “stagen”
+
 `git commit -m `= Om staged files te “commiten” voorzien van commetaar
+
 `git push` = Bestanden naar online repo sturen
 
 ## Git & Github
