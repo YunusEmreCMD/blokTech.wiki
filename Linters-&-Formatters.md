@@ -41,6 +41,7 @@ let age=12  ;
 var array = ['singleQuote',   "doubleQuote"   ];
 ```
 
+Na de fix
 
 ```js
 function hoi (naam) {
