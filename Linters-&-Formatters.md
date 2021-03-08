@@ -10,11 +10,15 @@ Linters geven warnings en error weer in je code, dit is echt enorm, maar ook ech
 ​
 Dit is geheel subjectief, maar ik gebruik momenteel ESlint
 
-JSLint is super gemakkelijk om gewoon te gebruiken, maar biedt niet genoeg maatwerk voor mijn behoeften. ESLint daarentegen biedt te super veel maatwerk, die doet erg veel voor je, dat vind ik erg handig.
+JSLint is super gemakkelijk om gewoon te gebruiken, maar biedt niet genoeg maatwerk voor mijn behoeften. 
 
-JSHint biedt de perfecte mix van gemak en functionaliteit voor mijn behoeften. Dat gezegd hebbende, past een van de andere wellicht beter bij uw persoonlijke behoeften.
+ESLint daarentegen biedt te super veel maatwerk, die doet erg veel voor je, dat vind ik erg handig. 
 
-ESLint is een voorbeeld van zo'n linter. ESLint zorgt ervoor dat je op de hoogte bent van je fouten en geeft aan hoe je deze kunt oplossen. Je kunt in de `.eslintrc` bepaalde rules aanmaken, hierin kun je aangeven waar de ESLint wel en niet op moeten letten met het geven van feedback of warning/error op je code, super handig!
+JSHint biedt hetzelfde als ESlint alleen vergt veel configuratie, ik hou van lekker makkelijk en simpel.
+
+ESLint zorgt ervoor dat je op de hoogte bent van je fouten en geeft aan hoe je deze kunt oplossen. Je kunt in de `.eslintrc` bepaalde rules aanmaken, hierin kun je aangeven waar de ESLint wel en niet op moeten letten met het geven van feedback of warning/error op je code, super handig!
+
+
 
 ## Voordelen van linters
 
@@ -24,6 +28,31 @@ verwarrende taalfuncties van JavaScript vermijd worden.
 Als gevolg hiervan bevat linted-code waarschijnlijk minder bugs.
 
 Door deze eenvoudige fouten op te sporen voordat een handmatige codereview wordt uitgevoerd, wordt het herzien van de code ook effectiever, aangezien de recensent zich kan concentreren op complexere kwesties.
+
+Zie hier wat ESlint doet met de volgende regels code wanneer je ESlint je document laat fixen.
+
+```js
+function hoi (    naam   ){
+var age=10;
+}
+
+let age=12  ;
+
+var array = ['singleQuote',   "doubleQuote"   ];
+```
+
+
+```js
+function hoi (naam) {
+   const age = 10;
+}
+
+const age = 12;
+
+const array = ['singleQuote', 'doubleQuote'];
+```
+
+Extra spacing wordt weggehaald, quotes worden recht getrokken, alles is nu single-quotes en `let` verandert in `const`.
 
 
 ### Formatters
