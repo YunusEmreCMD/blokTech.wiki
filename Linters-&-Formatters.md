@@ -17,8 +17,27 @@ ESLint daarentegen biedt te super veel maatwerk, die doet erg veel voor je, dat 
 JSHint biedt hetzelfde als ESlint alleen vergt veel configuratie, ik hou van lekker makkelijk en simpel.
 
 ESLint zorgt ervoor dat je op de hoogte bent van je fouten en geeft aan hoe je deze kunt oplossen. Je kunt in de `.eslintrc` bepaalde rules aanmaken, hierin kun je aangeven waar de ESLint wel en niet op moeten letten met het geven van feedback of warning/error op je code, super handig!
+Dit is een voorbeeld van een aantal rules die zijn opgesteld
 
-
+```js
+{
+  "extends": [
+    "wesbos"
+  ],
+  "rules": {
+    "no-console": 2,
+    "prettier/prettier": [
+      "error",
+      {
+        "trailingComma": "es5",
+        "singleQuote": true,
+        "printWidth": 120,
+        "tabWidth": 8,
+      }
+    ]
+  }
+}
+```
 
 ## Voordelen van linters
 
