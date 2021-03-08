@@ -1,3 +1,5 @@
-### Wireframe versie 1
+### Wireframe versie 1 (profiel aanmaken)
 
 ![Wireframe V1](https://github.com/YunusEmreCMD/blokTech/blob/main/images/Wireframes-ProjectTech-04.png)
+
+Het "account aanmaken" feature heb ik toch geschrapt, en ben ik begonnen met het realiseren van een nieuwe feature, namelijk "filteren".
