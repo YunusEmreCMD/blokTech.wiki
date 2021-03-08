@@ -12,17 +12,14 @@ Je kunt je code nesten, dit zorgt ervoor dat je niet de heletijd dezelfde code o
 
 ##### CSS
 
-> section {
-
-> }
-
-> section div {
-
-> }
-
-> section div h2{
-
-> }
+```
+section {
+}
+section div {
+}
+section div h2{
+}
+```
 
 ##### Sass
 
