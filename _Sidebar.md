@@ -19,7 +19,7 @@ Front-end
 ***
 
 
-## Configuration & Tools :wrench:
+### Configuration & Tools :wrench:
 
 * Git & Github
 * Progressive Enhancement
@@ -31,7 +31,7 @@ Front-end
 ***
 
 
-**Research :microscope:**
+### Research :microscope:
 
 * [Terminal](https://github.com/YunusEmreCMD/blokTech/wiki/Terminal)
 * [Sass](https://github.com/YunusEmreCMD/blokTech/wiki/Sass)
@@ -40,7 +40,7 @@ Front-end
 ***
 
 
-**Concept :crystal_ball:**
+### Concept :crystal_ball:
 
 * [Ideas & Concept](https://github.com/YunusEmreCMD/blokTech/wiki/Ideas-&-Concept)
 * [Requirments](https://github.com/YunusEmreCMD/blokTech/wiki/Requirement-list)
@@ -52,7 +52,7 @@ Front-end
 ***
 
 
-**Front-end :dart:**
+### Front-end :dart:
 
 * [Codeplan](https://github.com/YunusEmreCMD/blokTech/wiki/Codeplan)
 
@@ -60,7 +60,7 @@ Front-end
 ***
 
 
-**Meta :bookmark_tabs:**
+### Meta :bookmark_tabs:
 
 * Feedback
 * Resources
