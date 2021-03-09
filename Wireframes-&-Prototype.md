@@ -1,5 +1,11 @@
 Ik had in het begin de feature "account aanmaken" gekozen, die ik kort daarna heb geschrapt, en daarna ben ik begonnen met het realiseren van een nieuwe feature, namelijk "filteren". Dus ik ben op internet gaan zoeken naar inspiratie en bestaande apps die een filter feature hebben.
 
+## Filter feature voorbeeld 1 en 2
+
+Ik vind beide voorbeelden er clean uitzien, het is makkelijk te gebruiken en begrijpen. Ondanks dat je bij het linker voorbeeld veel hebt op op te filteren, hebben ze er goed over nagedacht hoe ze het best de filter feature kunnen opmaken en implementeren.
+
+![Filter feature 1](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-02.png)
+
 
 ### Wireframes
 
