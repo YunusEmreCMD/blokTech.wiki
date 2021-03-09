@@ -18,6 +18,10 @@ Mijn nieuwe ontwerp is nog vrij simpel, het is een eerste 1.0 versie. Als het we
 
 ![Gecodeerde V1](https://github.com/YunusEmreCMD/blokTech/blob/main/images/matching-app-feature-gecodeerd-V1.PNG)
 
+### Zo ziet de filter er uit, wanneer deze is uitgeklapt
+
+![Filter uitgeklapt](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-uigeklapt.PNG)
+
 
 ## Cards inspiratie
 
