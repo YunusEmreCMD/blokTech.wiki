@@ -19,7 +19,7 @@ if (true) {
 console.log(message); // ReferenceError: message is not defined
 ```
 
-Deze stuk code zal een error geven, dit komt doordat de variabele ```js message``` niet herkent wordt, deze is namelijk niet gedeclareerd. 
+Deze stuk code zal een error geven, dit komt doordat de variabele `message` niet herkent wordt, deze is namelijk niet gedeclareerd. 
 Wel binnen de functie, maar dit is buiten bereik van de console.log. De volgende blok code werkt wel, omdat ze samen in de functie zitten.
 
 ```js
