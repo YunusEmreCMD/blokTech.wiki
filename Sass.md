@@ -81,4 +81,8 @@ Met @extend kun je lange regels overnemen van elementen en deze toepassen bij ee
 ```scss
 $tekst-kleur = black;
 $accent-kleuren = #0075FF;
+
+h1 {
+color: $tekst-kleur;
+}
 ```
