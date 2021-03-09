@@ -167,6 +167,8 @@ class Alpaca {}
 Commentaar is belangrijk, alleen niet overal hoeft commentaar bij te staan, vaak documenteert de code zelf. Daarom is het beter om commentaar te plaatsen bij stukken code die complex zijn om moeilijk te begrijpen zijn.
 
 ### fout
+
+```js
 // variabele db aanmken met de waarde null
 let db = null;
 // functie om de database te connecten
@@ -193,6 +195,7 @@ connectDB()
 ```
 
 ### goed
+
 ```js
 let db = null;
 // functie om de database te connecten
