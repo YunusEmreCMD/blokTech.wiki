@@ -218,3 +218,39 @@ connectDB()
     console.log(error)
   });
 ```
+
+***
+
+## Formatters
+Door formatters te gebruiken kan je je code opschonen. Onnodige spaties worden weggehaald, quotes worden recht getrokken, inspringen wordt gefixt en let wordt verandert naar const zo nodig.
+
+### fout
+
+```js
+function hoi (    naam   ){
+var age=10;
+}
+
+let age=12  ;
+
+var array = ['singleQuote',   "doubleQuote"   ];
+```
+
+### goed
+
+```js
+function hoi (naam) {
+   const age = 10;
+}
+
+const age = 12;
+
+const array = ['singleQuote', 'doubleQuote'];
+```
+
+
+***
+
+### Bronnen
+
+[Clean code Javascript](https://github.com/ryanmcdermott/clean-code-javascript#formatting)
