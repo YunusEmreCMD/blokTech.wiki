@@ -110,7 +110,7 @@ function run() {
 run();
 ```
 
-### bronnen
+### Bronnen
 
 JavaScript Scope. (z.d.). Geraadpleegd op 9 maart 2021, van [https://www.w3schools.com/js/js_scope.asp](https://www.w3schools.com/js/js_scope.asp)
 
