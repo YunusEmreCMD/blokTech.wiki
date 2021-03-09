@@ -13,7 +13,7 @@
 * [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
 * [Closures](https://github.com/YunusEmreCMD/blokTech/wiki/Closures)
 * [Scope](https://github.com/YunusEmreCMD/blokTech/wiki/Scope)
-* Context
+* [Context](https://github.com/YunusEmreCMD/blokTech/wiki/Context)
 
 
 ***
