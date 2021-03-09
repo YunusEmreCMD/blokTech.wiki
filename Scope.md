@@ -88,7 +88,7 @@ Ook kun je in Javascript standalone code blocks maken, deze hebben ook een eigen
   console.log(message); // 'Hello'
 }
 ```
- 
+
 ## Nested scope
 
 Scopes kunnen ook genest worden, in de volgende voorbeeld zie je dat de if code block (scope) genest wordt in de functie van run, dit wordt ook wel inner scope genoemd. De scope die om een andere scope heen zit wordt de outer scope genoemd, in dit geval is dat de functie genaamd run.
