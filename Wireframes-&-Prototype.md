@@ -12,8 +12,15 @@ Ik vind de layout van beide features erg opvallen, het lijkt me tof om ook zoiet
 
 ![Filter feature hotels](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-3-4-hotels.png)
 
-### Wireframes
+### Eerste versie filter overlay
 
 Mijn nieuwe ontwerp is nog vrij simpel, het is een eerste 1.0 versie. Als het werkt, kan ik alles verder opmaken. Links V1.1 rechts V1.2.
 
 ![Gecodeerde V1](https://github.com/YunusEmreCMD/blokTech/blob/main/images/matching-app-feature-gecodeerd-V1.PNG)
+
+
+## Cards inspiratie
+
+![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-plaatsen.gif)
+![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-personen.gif)
+
