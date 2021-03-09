@@ -12,6 +12,8 @@
 #### Front-end
 * [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
 * [Closures](https://github.com/YunusEmreCMD/blokTech/wiki/Closures)
+* Scope
+* Context
 
 
 ***
@@ -20,6 +22,8 @@
 ### Configuration & Tools :wrench:
 
 * [Git & Github](https://github.com/YunusEmreCMD/blokTech/wiki/Git-&-Github)
+* Progressive Enhancement
+* Template Engines
 * [The World Of Development Tooling](https://github.com/YunusEmreCMD/blokTech/wiki/The-world-of-development-tooling)
 * [Linters & Formatters](https://github.com/YunusEmreCMD/blokTech/wiki/Linters-&-Formatters)
 
@@ -42,6 +46,7 @@
 * [Ideas & Concept](https://github.com/YunusEmreCMD/blokTech/wiki/Ideas-&-Concept)
 * [Requirments](https://github.com/YunusEmreCMD/blokTech/wiki/Requirement-list)
 * [Features](https://github.com/YunusEmreCMD/blokTech/wiki/Features)
+* Designing & Styling
 * [Wireframes & Prototype](https://github.com/YunusEmreCMD/blokTech/wiki/Wireframes-&-Prototype)
 
 
@@ -58,6 +63,6 @@
 
 ### Meta :bookmark_tabs:
 
-* [Feedback]()
-* [Resources]()
+* Feedback
+* Resources
 
