@@ -63,7 +63,6 @@ Met @extend kun je lange regels overnemen van elementen en deze toepassen bij ee
   transition: 1s;
   transition-timing-function: ease-out;
 
-  /* z-index: ; */
   padding: 1em 3em;
   margin-top: 4em;
   height: 100%;
@@ -77,4 +76,9 @@ Met @extend kun je lange regels overnemen van elementen en deze toepassen bij ee
     padding-top: 0.5em;
   }
 }
+```
+
+```scss
+$tekst-kleur = black;
+$accent-kleuren = #0075FF;
 ```
