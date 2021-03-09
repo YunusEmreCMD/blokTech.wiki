@@ -129,28 +129,88 @@ try {
 ***
 
 ## Consistent zijn
-Je kunt variabelen en functions zo aanmaken hoe jij het wilt, anderen kunnen het net iets anders doen, bijvoorbeeld met Camelcase of alleen kleineletters of alleen HOOFDLETTERS. Ondanks dat er een aantal richtlijnen zijn, maakt niet echt uit hoe je het precies doet. Wel is hierbij belangrijk dat je consistent blijft.
+Je kunt variabelen en functions zo aanmaken hoe jij het wilt, anderen kunnen het net iets anders doen, bijvoorbeeld met Camelcase of alleen kleineletters of alleen HOOFDLETTERS. Ondanks dat er een aantal richtlijnen zijn, maakt niet echt uit hoe je het precies doet. Wel is hierbij belangrijk dat je **consistent ** blijft.
 
 ### fout
-```js
-try {
-  functionThatMightThrow();
-} catch (error) {
-  console.log(error);
-}
+const DAYS_IN_WEEK = 7;
+const daysInMonth = 30;
+
+const songs = ["Back In Black", "Stairway to Heaven", "Hey Jude"];
+const Artists = ["ACDC", "Led Zeppelin", "The Beatles"];
+
+function eraseDatabase() {}
+function restore_database() {}
+
+class animal {}
+class Alpaca {}
 ```
 
 ### goed
 ```js
-try {
-  functionThatMightThrow();
-} catch (error) {
-  // One option (more noisy than console.log):
-  console.error(error);
-  // Another option:
-  notifyUserOfError(error);
-  // Another option:
-  reportErrorToService(error);
-  // OR do all three!
+const DAYS_IN_WEEK = 7;
+const DAYS_IN_MONTH = 30;
+
+const SONGS = ["Back In Black", "Stairway to Heaven", "Hey Jude"];
+const ARTISTS = ["ACDC", "Led Zeppelin", "The Beatles"];
+
+function eraseDatabase() {}
+function restoreDatabase() {}
+
+class Animal {}
+class Alpaca {}
+```
+
+
+***
+
+## Commentaar
+Commentaar is belangrijk, alleen niet overal hoeft commentaar bij te staan, vaak documenteert de code zelf. Daarom is het beter om commentaar te plaatsen bij stukken code die complex zijn om moeilijk te begrijpen zijn.
+
+### fout
+// variabele db aanmken met de waarde null
+let db = null;
+// functie om de database te connecten
+async function connectDB () {
+  // URI van de .env file ophalen
+  const uri = process.env.DB_URI
+  // connectie maken met de database
+  const options = { useUnifiedTopology: true };
+  const client = new MongoClient(uri, options)
+  // wachten totdat er geconnect wordt
+  await client.connect();
+  // haalt de db naam op
+  db = await client.db(process.env.DB_NAME)
 }
+connectDB()
+  .then(() => {
+    // succes om te verbinden
+    console.log('Feest!')
+  })
+  .catch( error => {
+    // geen succes om te verbinden
+    console.log(error)
+  });
+```
+
+### goed
+```js
+let db = null;
+// functie om de database te connecten
+async function connectDB () {
+  const uri = process.env.DB_URI
+  // connectie maken met de database
+  const options = { useUnifiedTopology: true };
+  const client = new MongoClient(uri, options)
+  await client.connect();
+  db = await client.db(process.env.DB_NAME)
+}
+connectDB()
+  .then(() => {
+    // succes om te verbinden
+    console.log('Feest!')
+  })
+  .catch( error => {
+    // geen succes om te verbinden
+    console.log(error)
+  });
 ```
