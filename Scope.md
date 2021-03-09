@@ -109,3 +109,9 @@ function run() {
 
 run();
 ```
+
+### bronnen
+
+JavaScript Scope. (z.d.). Geraadpleegd op 9 maart 2021, van [https://www.w3schools.com/js/js_scope.asp](https://www.w3schools.com/js/js_scope.asp)
+Scope in JavaScript. (z.d.). Geraadpleegd op 9 maart 2021, van [https://www.tutorialsteacher.com/javascript/scope-in-javascript](https://www.tutorialsteacher.com/javascript/scope-in-javascript)
+Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Geraadpleegd op 9 maart 2021, van [https://dmitripavlutin.com/javascript-scope/#:%7E:text=The%20scope%20is%20an%20important,of%20variables%20is%20a%20must.](https://dmitripavlutin.com/javascript-scope/#:%7E:text=The%20scope%20is%20an%20important,of%20variables%20is%20a%20must.)
