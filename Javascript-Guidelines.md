@@ -15,8 +15,9 @@ var filterKnop = document.getElementById("filter-knop");
 var knnopppp = document.getElementById("filter-knop");
 ```
 
+***
 
-## Functies
+## Functie 1 actie
 Dit is 1 van de belangrijkste regels onder developers. Wanneer functies meer dan 1 ding doen zijn ze harder te composen en testen. Daarom is het handig om functies apart te schrijven, dit maakt de code wat cleaner.
 
 ### fout
@@ -41,4 +42,54 @@ function isActiveClient(client) {
   const clientRecord = database.lookup(client);
   return clientRecord.isActive();
 }
+```
+
+***
+
+## Functie namen
+Functie namen moeten aangeven wat ze doen.
+
+### fout
+```js
+var filterKnop = document.getElementById("filter-knop");
+```
+
+### goed
+```js
+function openen() {
+  document.body.classList.toggle("filterOverlayOpenen");
+}
+```
+
+***
+
+## Verwijder onnodige/oude code
+Dubbele, ook wel soms dode code genoemd heeft geen reden om in je code te staan. Als deze niet aangeroepen wordt, of er wordt niks mee gedaan kan je deze gewoon verwijderen. Als je het toch ooit nodig hebt heb je alles op Github staan. (Ik heb alles omgezet naar dynamische content, dus alle statische content kan weg.)
+
+### fout
+```js
+const express = require('express');
+const exphbs = require('express-handlebars');
+const app = express();
+const dotenv = require('dotenv').config();
+const { MongoClient } = require('mongodb');
+const port = 3000;
+
+
+// Array voor statische content
+const gebruikers = [
+  {naam: "Yunus Emre Alkan", soortGebruiker: "Werkzoekende", opleidingsniveau: "Hbo", leerjaar: 2, functie: "Creative designer", dienstverband: "Stage"},
+  {naam: "Ali", soortGebruiker: "Werkzoekende", opleidingsniveau: "Universiteit", leerjaar: 3, functie: "Architect", dienstverband: "Stage"},
+  {naam: "Lisa", soortGebruiker: "Werkzoekende", opleidingsniveau: "Mbo", leerjaar: 1, functie: "Apotheek assistente", dienstverband: "Part-time"}
+]
+```
+
+### goed
+```js
+const express = require('express');
+const exphbs = require('express-handlebars');
+const app = express();
+const dotenv = require('dotenv').config();
+const { MongoClient } = require('mongodb');
+const port = 3000;
 ```
