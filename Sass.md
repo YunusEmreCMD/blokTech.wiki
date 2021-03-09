@@ -83,6 +83,6 @@ $tekst-kleur = black;
 $accent-kleuren = #0075FF;
 
 h1 {
-color: $tekst-kleur;
+   color: $tekst-kleur;
 }
 ```
