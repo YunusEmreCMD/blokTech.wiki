@@ -7,10 +7,10 @@ Gebruik betekenisvolle en uitspreekbare variabele namen.
 
 ### fout
 ```js
-const yyyymmdstr = moment().format("YYYY/MM/DD");
+var filterKnop = document.getElementById("filter-knop");
 ```
 
 ### goed
 ```js
-const currentDate = moment().format("YYYY/MM/DD");
+var knnopppp = document.getElementById("filter-knop");
 ```
