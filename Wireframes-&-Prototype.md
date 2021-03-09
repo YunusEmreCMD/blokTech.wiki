@@ -1,12 +1,12 @@
 Ik had in het begin de feature "account aanmaken" gekozen, die ik kort daarna heb geschrapt, en daarna ben ik begonnen met het realiseren van een nieuwe feature, namelijk "filteren". Dus ik ben op internet gaan zoeken naar inspiratie en bestaande apps die een filter feature hebben.
 
-## Filter feature voorbeeld 1 en 2
+## Filter feature voorbeeld 1 en 2 - hotel en workout
 
 Ik vind beide voorbeelden er clean uitzien, het is makkelijk te gebruiken en begrijpen. Ondanks dat je bij het linker voorbeeld veel hebt op op te filteren, hebben ze er goed over nagedacht hoe ze het best de filter feature kunnen opmaken en implementeren.
 
 ![Filter feature hotel en workouts](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-3-4-hotels.png)
 
-## Filter feature voorbeeld 3
+## Filter feature voorbeeld 3 en 4 - hotels
 
 ![Filter feature hotels](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-1-2-hotel-workout.png)
 
