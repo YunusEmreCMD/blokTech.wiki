@@ -1,4 +1,4 @@
-De app heeft nog geen naam, maar het is een app waarbij werkzoekende en werkgevers elkaar kunnen vinden. Werkgevers stellen een project of baan openbaar (met daarin de bijhorende informatie over het project of de baan, eisen/wensen van het bedrijf en de werkzoeker waarnaar ze opzoek zijn.), waarop werkzoekende op kunnen reageren door het te liken, als het iets lijkt voor hen (grote kans van wel, want ze geven in de app de kwaliteiten en competenties aan. De app matcht de werkzoeker met de werkgever, op basis van de wensen en eisen van beide partijen.
+QuickJob is een app waarbij werkzoekende en werkgevers elkaar kunnen vinden. Werkgevers stellen een project of baan openbaar (met daarin de bijhorende informatie over het project of de baan, eisen/wensen van het bedrijf en de werkzoeker waarnaar ze opzoek zijn.), waarop werkzoekende op kunnen reageren door het te liken, als het iets lijkt voor hen (grote kans van wel, want ze geven in de app de kwaliteiten en competenties aan. De app matcht de werkzoeker met de werkgever, op basis van de wensen en eisen van beide partijen.
 
 ## 5 Jobstories
 
