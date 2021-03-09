@@ -4,8 +4,11 @@ Ik had in het begin de feature "account aanmaken" gekozen, die ik kort daarna he
 
 Ik vind beide voorbeelden er clean uitzien, het is makkelijk te gebruiken en begrijpen. Ondanks dat je bij het linker voorbeeld veel hebt op op te filteren, hebben ze er goed over nagedacht hoe ze het best de filter feature kunnen opmaken en implementeren.
 
-![Filter feature 1](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-02.png)
+![Filter feature hotel en workouts](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-3-4-hotels.png)
 
+## Filter feature voorbeeld 3
+
+![Filter feature hotels](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-1-2-hotel-workout.png)
 
 ### Wireframes
 
