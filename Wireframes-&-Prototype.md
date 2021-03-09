@@ -27,6 +27,9 @@ Ik wil de resultaten in cards (design principe) weergeven, dat lijkt mij het cle
 ![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-personen.gif)
 ![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-personen.gif)
 
+
+### Cards omdraaien
+
 Ik wil wanneer je op een card klikt je meer informatie krijgt over of de werkzoekende of de werkgever. Dit had ik al in het begin in mijn hoofd, het moet er ongeveer zo uit komen te zien:
 
 ![Cards omdraaien](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-omdraaien.gif)
