@@ -2,16 +2,16 @@ Context is gerelateerd aan objecten. Het verwijst naar het object waartoe een fu
 
 Stel je zou binnen een functie het volgende zeggen: `this.userName`, wordt er verwezen naar de eigenschap `userName`, die hoort bij het object waartoe die functie behoort.
 
-Klein voorbeeldje
+Een klein voorbeeld
 
 Als je bijvoorbeeld het volgende in de console van de browser plaatst, refereert `this` naar het geen wat links na de punt staat.
 
 ```js
 let dog = {
-sound: ‘woof’
-talk: function() {
-console.log(this.sound)
-}
+ sound: ‘woof’
+ talk: function() {
+ console.log(this.sound)
+ }
 }
 dog.talk()
 ```
@@ -29,10 +29,12 @@ Stel dat je een functie wilt aanroepen en deze een specifieke object wilt meegev
 
 ```js
 var sayName = () = { 
-console.log ('Mijn naam is' + this.name); 
+   console.log ('Mijn name is' + this.name); 
+});
+
 var stacey = { 
-naam: 'Stacey', 
-leeftijd: 34 
+name: 'Stacey', 
+age: 34 
 };
 ```
 
@@ -52,6 +54,10 @@ Door apply te gebruiken kan je argumenten in een array stoppen. In de volgende v
 ```js
 var sayName = function(lang1, lang2, lang3) {
  console.log(‘I know ’ + lang1 + ‘ , ’+  lang2 + ‘ and  ’+ lang3‘.’);
-};var languages = [‘JavaScript’, ‘Ruby’, ‘Python’]sayName.apply(languages)
-wanneer je dit logt, zul je “I know Javascript, Ruby and Phython” terug krijgen.
+};
+
+var languages = [‘JavaScript’, ‘Ruby’, ‘Python’]
+
+sayName.apply(languages)
 ```
+wanneer je dit logt, zul je “I know Javascript, Ruby and Phython” terug krijgen.
