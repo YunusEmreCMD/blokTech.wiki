@@ -132,6 +132,7 @@ try {
 Je kunt variabelen en functions zo aanmaken hoe jij het wilt, anderen kunnen het net iets anders doen, bijvoorbeeld met Camelcase of alleen kleineletters of alleen HOOFDLETTERS. Ondanks dat er een aantal richtlijnen zijn, maakt niet echt uit hoe je het precies doet. Wel is hierbij belangrijk dat je **consistent ** blijft.
 
 ### fout
+```js
 const DAYS_IN_WEEK = 7;
 const daysInMonth = 30;
 
@@ -169,7 +170,6 @@ Commentaar is belangrijk, alleen niet overal hoeft commentaar bij te staan, vaak
 ### fout
 
 ```js
-
 // variabele db aanmken met de waarde null
 let db = null;
 // functie om de database te connecten
