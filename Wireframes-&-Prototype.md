@@ -23,4 +23,5 @@ Mijn nieuwe ontwerp is nog vrij simpel, het is een eerste 1.0 versie. Als het we
 
 ![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-plaatsen.gif)
 ![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-personen.gif)
+![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-personen.gif)
 
