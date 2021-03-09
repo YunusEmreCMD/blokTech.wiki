@@ -31,8 +31,14 @@ Ik wil de resultaten in cards (design principe) weergeven, dat lijkt mij het cle
 ![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-personen.gif)
 ![Cards swipen](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-inspiratie-personen.gif)
 
+### Volgende stap: Kaarten omdraaien
 
-### Cards omdraaien
+Ik heb een interface gemaakt met cards en de stijl aangepast, je kunt hierin scrollen naar de zijkant. Nu zie je alle cards uiteraard, maar binnenkort moet er gefilterd kunnen worden.
+
+![Cards gecodeerd](https://github.com/YunusEmreCMD/blokTech/blob/main/images/cards-gecodeerd-01.png)
+
+
+## Volgende stap: Kaarten omdraaien
 
 Ik wil wanneer je op een card klikt je meer informatie krijgt over of de werkzoekende of de werkgever. Dit had ik al in het begin in mijn hoofd, het moet er ongeveer zo uit komen te zien:
 
