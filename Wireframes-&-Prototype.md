@@ -4,13 +4,13 @@ Ik had in het begin de feature "account aanmaken" gekozen, die ik kort daarna he
 
 Ik vind beide voorbeelden er clean uitzien, het is makkelijk te gebruiken en begrijpen. Ondanks dat je bij het linker voorbeeld veel hebt op op te filteren, hebben ze er goed over nagedacht hoe ze het best de filter feature kunnen opmaken en implementeren.
 
-![Filter feature hotel en workouts](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-3-4-hotels.png)
+![Filter feature hotel en workouts](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-1-2-hotel-workout.png)
 
 ## Filter feature voorbeeld 3 en 4 - hotels
 
 Ik vind de layout van beide features erg opvallen, het lijkt me tof om ook zoiets in mijn design te verwerken. Het kleurgebruik vind ik ook cool, het geeft een mooie uitstraling. Ook vind ik de icoontjes leuk die worden gebruikt in het rechter voorbeeld.
 
-![Filter feature hotels](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-1-2-hotel-workout.png)
+![Filter feature hotels](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-3-4-hotels.png)
 
 ### Wireframes
 
