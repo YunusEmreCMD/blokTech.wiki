@@ -6,7 +6,7 @@ Zoals ik net al aangaf bestaat een scope uit 2 soorten bereik.
 
 ## Lokale Javascript variabelen
 
-Variabelen die binnen een Javascript functie zijn gedeclareerd, worden lokaal voor de functie. Dit houdt in dat je deze variabele alleen in deze specifieke functie kan gebruiken en niet er buiten.
+Variabelen die binnen een Javascript functie zijn gedeclareerd, worden lokaal voor de functie. Dit houdt in dat je deze variabele alleen in deze specifieke functie kan gebruiken en niet erbuiten.
 
 > Omdat lokale variabelen alleen binnen de functie worden herkend, kunnen variabelen met dezelfde naam in andere functies gebruikt worden.
 
@@ -19,7 +19,7 @@ if (true) {
 console.log(message); // ReferenceError: message is not defined
 ```
 
-Deze stuk code zal een error geven, dit komt doordat de variabele `message` niet herkent wordt, deze is namelijk niet gedeclareerd. 
+Deze stuk code zal een error geven, dit komt doordat de variabele ```js message``` niet herkent wordt, deze is namelijk niet gedeclareerd. 
 Wel binnen de functie, maar dit is buiten bereik van de console.log. De volgende blok code werkt wel, omdat ze samen in de functie zitten.
 
 ```js
