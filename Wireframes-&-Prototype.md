@@ -8,10 +8,12 @@ Ik vind beide voorbeelden er clean uitzien, het is makkelijk te gebruiken en beg
 
 ## Filter feature voorbeeld 3 en 4 - hotels
 
+Ik vind de layout van beide features erg opvallen, het lijkt me tof om ook zoiets in mijn design te verwerken. Het kleurgebruik vind ik ook cool, het geeft een mooie uitstraling. Ook vind ik de icoontjes leuk die worden gebruikt in het rechter voorbeeld.
+
 ![Filter feature hotels](https://github.com/YunusEmreCMD/blokTech/blob/main/images/filter-inspiratie-1-2-hotel-workout.png)
 
 ### Wireframes
 
 Mijn nieuwe ontwerp is nog vrij simpel, het is een eerste 1.0 versie. Als het werkt, kan ik alles verder opmaken. Links V1.1 rechts V1.2.
 
-![Gecodeerde V1](https://github.com/YunusEmreCMD/blokTech/blob/main/images/matching-app-feature-gecodeerd-01.PNG)
+![Gecodeerde V1](https://github.com/YunusEmreCMD/blokTech/blob/main/images/matching-app-feature-gecodeerd-V1.PNG)
