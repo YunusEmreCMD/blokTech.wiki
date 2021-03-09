@@ -1,6 +1,6 @@
 Context is gerelateerd aan objecten. Het verwijst naar het object waartoe een functie behoort. Wanneer een JavaScript-sleutelwoord “this” wordt gebruikt, verwijst het naar het object waartoe de functie behoort.
 
-Stel je zou binnen een functie het volgende zeggen: "this.userName", wordt er verwezen naar de eigenschap "userName", die hoort bij het object waartoe die functie behoort.
+Stel je zou binnen een functie het volgende zeggen: `this.userName`, wordt er verwezen naar de eigenschap `userName`, die hoort bij het object waartoe die functie behoort.
 
 Klein voorbeeldje
 
@@ -21,7 +21,7 @@ We kunnen de context van `this` begrijpen, door te kijken in welke scope deze zi
 
 ## Explicit binding
 
-Het is belangrijk om in gedachten te houden dat door gebruik te maken van de JavaScript-methode call () of apply () de context kunt wijzigen waarin een functie wordt uitgevoerd. Dit verandert op zijn beurt de betekenis van "this" binnen die functie wanneer deze wordt uitgevoerd.
+Het is belangrijk om in gedachten te houden dat door gebruik te maken van de JavaScript-methode call () of apply () de context kunt wijzigen waarin een functie wordt uitgevoerd. Dit verandert op zijn beurt de betekenis van `this` binnen die functie wanneer deze wordt uitgevoerd.
 
 ### Call
 
