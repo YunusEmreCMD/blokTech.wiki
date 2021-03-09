@@ -12,7 +12,7 @@
 #### Front-end
 * [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
 * [Closures](https://github.com/YunusEmreCMD/blokTech/wiki/Closures)
-* Scope
+* [Scope](https://github.com/YunusEmreCMD/blokTech/wiki/Scope)
 * Context
 
 
