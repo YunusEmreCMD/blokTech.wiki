@@ -169,6 +169,7 @@ Commentaar is belangrijk, alleen niet overal hoeft commentaar bij te staan, vaak
 ### fout
 
 ```js
+
 // variabele db aanmken met de waarde null
 let db = null;
 // functie om de database te connecten
