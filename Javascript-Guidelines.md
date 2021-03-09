@@ -17,7 +17,7 @@ var knnopppp = document.getElementById("filter-knop");
 
 ***
 
-## Functie 1 actie
+## Functie moet maar 1 actie hebben
 Dit is 1 van de belangrijkste regels onder developers. Wanneer functies meer dan 1 ding doen zijn ze harder te composen en testen. Daarom is het handig om functies apart te schrijven, dit maakt de code wat cleaner.
 
 ### fout
@@ -92,4 +92,65 @@ const app = express();
 const dotenv = require('dotenv').config();
 const { MongoClient } = require('mongodb');
 const port = 3000;
+
+// statische content verwijderd
+```
+
+
+***
+
+## Error handeling
+Probeer errors altijd weer te geven, en probeer na te denken over de errors die kunnen ontstaan.
+
+### fout
+```js
+try {
+  functionThatMightThrow();
+} catch (error) {
+  console.log(error);
+}
+```
+
+### goed
+```js
+try {
+  functionThatMightThrow();
+} catch (error) {
+  // One option (more noisy than console.log):
+  console.error(error);
+  // Another option:
+  notifyUserOfError(error);
+  // Another option:
+  reportErrorToService(error);
+  // OR do all three!
+}
+```
+
+***
+
+## Consistent zijn
+Je kunt variabelen en functions zo aanmaken hoe jij het wilt, anderen kunnen het net iets anders doen, bijvoorbeeld met Camelcase of alleen kleineletters of alleen HOOFDLETTERS. Ondanks dat er een aantal richtlijnen zijn, maakt niet echt uit hoe je het precies doet. Wel is hierbij belangrijk dat je consistent blijft.
+
+### fout
+```js
+try {
+  functionThatMightThrow();
+} catch (error) {
+  console.log(error);
+}
+```
+
+### goed
+```js
+try {
+  functionThatMightThrow();
+} catch (error) {
+  // One option (more noisy than console.log):
+  console.error(error);
+  // Another option:
+  notifyUserOfError(error);
+  // Another option:
+  reportErrorToService(error);
+  // OR do all three!
+}
 ```
