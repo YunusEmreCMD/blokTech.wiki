@@ -10,10 +10,10 @@
 * [Higher Order Functions](https://github.com/YunusEmreCMD/blokTech/wiki/Higher-Order-functions)
 
 #### Front-end
-* [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
-* [Closures](https://github.com/YunusEmreCMD/blokTech/wiki/Closures)
 * [Scope](https://github.com/YunusEmreCMD/blokTech/wiki/Scope)
 * [Context](https://github.com/YunusEmreCMD/blokTech/wiki/Context)
+* [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
+* [Closures](https://github.com/YunusEmreCMD/blokTech/wiki/Closures)
 
 
 ***
