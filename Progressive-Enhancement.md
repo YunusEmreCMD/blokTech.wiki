@@ -54,4 +54,16 @@ Dit is een leuke gifje en plaatje die dit visualiseert
 
 ## Optimalisatie
 
-Voor gebruikers die een oude browser gebruiken of geen goede internetverbinding horen hier geen last van te krijgen, ze moeten niet het gevoel krijgen dat ze wat missen. Het is wel jammer dat sommige deze extra features niet kunnen zien, maar het heeft ook voordeel het ontwikkelen van een basisversie zonder toeters en bellen, die optioneel wordt verrijkt, komt ten goede aan de toegankelijkheid en de gebruiksvriendelijkheid van een website. Doordat deze basisversie is gebaseerd op ‘gewone’ HTML zijn websites die uitgaan van progressive enhancement doorgaans ook beter geoptimaliseerd voor zoekmachines.
+Je wilt niet dat gebruikers die een oude browser gebruiken of geen goede internetverbinding hier last van gaan krijgen, ze moeten niet het gevoel krijgen dat ze wat missen. Het is wel jammer dat sommige gebruikers deze extra features niet kunnen zien, maar het heeft ook een voordeel. Het ontwikkelen van een basisversie zonder toeters en bellen, die optioneel wordt verrijkt, komt ten goede aan de toegankelijkheid en de gebruiksvriendelijkheid van een website. Doordat deze basisversie is gebaseerd op ‘gewone’ HTML zijn websites die uitgaan van progressive enhancement doorgaans ook beter geoptimaliseerd voor zoekmachines.
+
+
+## Bronnen
+
+Wikipedia contributors. (2021, 8 februari). Progressive enhancement. Geraadpleegd op 9 maart 2021, van [https://en.wikipedia.org/wiki/Progressive_enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement)
+
+Progressive Enhancement - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (2020, 15 september). Geraadpleegd op 9 maart 2021, van [https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+
+freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 9 maart 2021, van [https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/](https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/)
+
+Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? Geraadpleegd op 9 maart 2021, van [https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/](https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/)
+
