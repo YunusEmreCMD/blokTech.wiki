@@ -10,6 +10,8 @@ Bij progressive enhancement wordt daarom van een website of webapplicatie eerst 
 
 Maar voor gebruikers met een beter presenterend apparaat (wat kan komen door de internetsnelheid of door een geavanceerde browser) krijgt deze gebruiker een betere ervaring met de website, de gebruik interface wordt verrijkt. Op de al bestaande basislaag komt als het ware een extra laag met functionaliteiten of opmaak (Dit komt omdat alle vereiste code hiervoor uitgevoerd kan worden.)
 
+![Progressive enhancement devices](https://github.com/YunusEmreCMD/blokTech/blob/main/images/Progressive-enhancement-devices.jpg)
+
 
 ## Kern principes
 
