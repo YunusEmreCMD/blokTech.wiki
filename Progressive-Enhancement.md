@@ -68,7 +68,7 @@ Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? Ge
 
 ### Illustraties
 
-Gustafson, A. (2008). 3 fases progressive Enhancement geïllustreerd a.d.h.v. een man [Illustratie]. Geraadpleegd van ![https://alistapart.com/wp-content/uploads/2012/07/progenh.jpg?w=540](https://alistapart.com/wp-content/uploads/2012/07/progenh.jpg?w=540)
+Gustafson, A. (2008). 3 fases progressive Enhancement geïllustreerd a.d.h.v. een man [Illustratie]. Geraadpleegd van [https://alistapart.com/wp-content/uploads/2012/07/progenh.jpg?w=540](https://alistapart.com/wp-content/uploads/2012/07/progenh.jpg?w=540)
 
-Korolyov, A. (z.d.). Progressive Enhancement Devices [Illustratie]. Geraadpleegd van ![https://www.mavenecommerce.com/2017/10/31/progressive-enhancement-vs-graceful-degradation/](https://www.mavenecommerce.com/2017/10/31/progressive-enhancement-vs-graceful-degradation/)
+Korolyov, A. (z.d.). Progressive Enhancement Devices [Illustratie]. Geraadpleegd van [https://www.mavenecommerce.com/2017/10/31/progressive-enhancement-vs-graceful-degradation/](https://www.mavenecommerce.com/2017/10/31/progressive-enhancement-vs-graceful-degradation/)
 
