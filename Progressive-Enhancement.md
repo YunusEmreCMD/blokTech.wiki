@@ -40,7 +40,7 @@ Deze laag verzamelt de bovenstaande lagen samen om een ​​strategisch slimme 
 
 JavaScript maakt de robuustheid van de functies mogelijk door ze als afzonderlijke modules te behouden. Hierdoor kunnen de functies onafhankelijk beschikbaar zijn, ondanks dat een paar scripts niet succesvol konden worden uitgevoerd vanwege compatibiliteitsproblemen met de browser.
 
-Dit is een leuke gif die dit visualiseert
+Dit is een leuke gifje en plaatje die dit visualiseert
 
 
 ![Progressive Enhancement Voorbeeld](https://github.com/YunusEmreCMD/blokTech/blob/main/images/progressive-enhancement-voorbeeld.gif)
