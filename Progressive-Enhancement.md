@@ -1,5 +1,4 @@
-Progressive enhancement (PE) kent vele benamingen, sommige noemen het een krachtige methodologie of techniek, anderen noemen het een ontwerpfilosofie en weer anderen noemen het een strategie. Maar het komt allemaal op het zelfde neer, bij progressive enhancement wordt binnen een webpagina eerst de nadruk gelegd op de web content. De content/inhoud wordt in eerste instantie beschikbaar gesteld voor alle soorten gebruikers en alle soorten browsers. Dus iedereen heeft toegang tot de basisinhoud en functionaliteit van een webpagina. 
-Dus in het kort: Iedereen heeft toegang tot de basisinhoud, ongeacht de browser en internetverbinding, terwijl mensen met extra of geavanceerde browserfuncties of snellere internettoegang in plaats daarvan de verbeterde versie krijgen.
+Progressive enhancement (PE) kent vele benamingen, sommige noemen het een krachtige methodologie of techniek, anderen noemen het een ontwerpfilosofie en weer anderen noemen het een strategie. Maar het komt allemaal op het zelfde neer, bij progressive enhancement wordt binnen een webpagina eerst de nadruk gelegd op de web content. De content/inhoud wordt in eerste instantie beschikbaar gesteld voor alle soorten gebruikers en alle soorten browsers. Dus iedereen heeft toegang tot de basisinhoud en functionaliteit van een webpagina.
 
 
 ## Toegankelijkheid
