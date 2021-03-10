@@ -2,7 +2,7 @@ Progressive enhancement (PE) kent vele benamingen, sommige noemen het een kracht
 Dus in het kort: Iedereen heeft toegang tot de basisinhoud, ongeacht de browser en internetverbinding, terwijl mensen met extra of geavanceerde browserfuncties of snellere internettoegang in plaats daarvan de verbeterde versie krijgen.
 
 
-## Toegangelijkheid
+## Toegankelijkheid
 
 Het is belangrijk om websites voor iedereen toegankelijk te maken, het is belangrijker dat het werkt voor iedereen dan dat een aantal gebruikers een super ervaring krijgen, omdat ze een betere browser hebben. Er moet een fall-back zijn, wanneer gebruikers geen grote bandbreedte hebben of geavanceerde functie moeten ze ook goed gebruik kunnen maken van de website en eigenlijk niet in de gaten hebben dat ze iets missen of mis zijn gelopen.
 
@@ -11,6 +11,39 @@ Bij progressive enhancement wordt daarom van een website of webapplicatie eerst 
 Maar voor gebruikers met een beter presenterend apparaat (wat kan komen door de internetsnelheid of door een geavanceerde browser) krijgt deze gebruiker een betere ervaring met de website, de gebruik interface wordt verrijkt. Op de al bestaande basislaag komt als het ware een extra laag met functionaliteiten of opmaak (Dit komt omdat alle vereiste code hiervoor uitgevoerd kan worden.)
 
 
+## Kern principes
+
+De progressieve verbeteringsstrategie bestaat uit de volgende kernprincipes: [3]
+
+1. Basisinhoud moet toegankelijk zijn voor alle webbrowsers.
+2. De basisfunctionaliteit moet toegankelijk zijn voor alle webbrowsers.
+3. Dunne, semantische opmaak bevat alle inhoud.
+4. Verbeterde lay-out wordt geleverd door extern gekoppelde CSS.
+5. Verbeterd gedrag wordt geleverd door onopvallend , extern gekoppeld JavaScript.
+6. De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd.
+
+
+## De 3 fases
+
+### Inhoudslaag - HTML
+
+Dit is de laag die zich richt op de kerninhoud van de webpagina door middel van rijke semantische HTML-markeringen. Rijke Semantic HTML-markup-tags zorgen voor een goed gestructureerde inhoud die de vereiste betekenis en idee aan de eindgebruiker overbrengt.
+
+### Presentatie laag - CSS
+
+Met de evolutie van HTML5 met Semantic HTML-markup, heeft de website-styling ook een evolutie gezien ten opzichte van CSS3. HTML5 en CSS3 gaan heel goed samen, waardoor de webpagina aantrekkelijker wordt met kleuren, afbeeldingen, achtergronden, verlopen, schaduwen, teksteffecten en heel veel elementen om de algehele gebruikerservaring te verbeteren.
+
+
+### Functionaliteiten - JavaScript
+
+Deze laag verzamelt de bovenstaande lagen samen om een ​​strategisch slimme webpagina op te bouwen. Het richt zich meer op de prestaties van het webontwerp, met behulp van onopvallend JavaScript of jQuery.
+
+JavaScript maakt de robuustheid van de functies mogelijk door ze als afzonderlijke modules te behouden. Hierdoor kunnen de functies onafhankelijk beschikbaar zijn, ondanks dat een paar scripts niet succesvol konden worden uitgevoerd vanwege compatibiliteitsproblemen met de browser.
+
+
+
+
+
 ## Optimalisatie
- 
+
 Voor gebruikers die een oude browser gebruiken of geen goede internetverbinding horen hier geen last van te krijgen, ze moeten niet het gevoel krijgen dat ze wat missen. Het is wel jammer dat sommige deze extra features niet kunnen zien, maar het heeft ook voordeel het ontwikkelen van een basisversie zonder toeters en bellen, die optioneel wordt verrijkt, komt ten goede aan de toegankelijkheid en de gebruiksvriendelijkheid van een website. Doordat deze basisversie is gebaseerd op ‘gewone’ HTML zijn websites die uitgaan van progressive enhancement doorgaans ook beter geoptimaliseerd voor zoekmachines.
