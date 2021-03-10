@@ -10,8 +10,9 @@
 * [Higher Order Functions](https://github.com/YunusEmreCMD/blokTech/wiki/Higher-Order-functions)
 
 #### Front-end
-* [Scope](https://github.com/YunusEmreCMD/blokTech/wiki/Scope)
+* [Progressive Enhancement](https://github.com/YunusEmreCMD/blokTech/wiki/Progressive-Enhancement)
 * [Context](https://github.com/YunusEmreCMD/blokTech/wiki/Context)
+* [Scope](https://github.com/YunusEmreCMD/blokTech/wiki/Scope)
 * [Hoisting](https://github.com/YunusEmreCMD/blokTech/wiki/Hoisting)
 * [Closures](https://github.com/YunusEmreCMD/blokTech/wiki/Closures)
 
@@ -22,7 +23,6 @@
 ### Configuration & Tools :wrench:
 
 * [Git & Github](https://github.com/YunusEmreCMD/blokTech/wiki/Git-&-Github)
-* Progressive Enhancement
 * Template Engines
 * [The World Of Development Tooling](https://github.com/YunusEmreCMD/blokTech/wiki/The-world-of-development-tooling)
 * [Linters & Formatters](https://github.com/YunusEmreCMD/blokTech/wiki/Linters-&-Formatters)
@@ -33,9 +33,9 @@
 
 ### Research :microscope:
 
+* [Coding Guidelines](https://github.com/YunusEmreCMD/blokTech/wiki/Coding-Guidelines)
 * [Terminal](https://github.com/YunusEmreCMD/blokTech/wiki/Terminal)
 * [Sass](https://github.com/YunusEmreCMD/blokTech/wiki/Sass)
-* [Coding Guidelines](https://github.com/YunusEmreCMD/blokTech/wiki/Coding-Guidelines)
 
 
 ***
