@@ -100,12 +100,8 @@ Wanneer de programmeertechniek MVC wordt gebruikt, en programmeurs zijn bekend m
 
 ## Bronnen
 
-[Wikipedia MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
-
-[Jouw Informatie - MVC](https://software.jouwinformatie.nl/wat-is-mvc-model-view-controller.98.html)
-
-[Sitemasters - MVC](http://www.sitemasters.be/tutorials/1/1/509/PHP/MVC_pattern_uitgelegd)
-
-[Guru99 - MVC Afbeelding](https://www.guru99.com/mvc-tutorial.html)
-
-[Taniarascia - Voorbeeld Code](https://www.taniarascia.com/javascript-mvc-todo-app/)
+[Wikipedia MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)<br>
+[Jouw Informatie - MVC](https://software.jouwinformatie.nl/wat-is-mvc-model-view-controller.98.html)<br>
+[Sitemasters - MVC](http://www.sitemasters.be/tutorials/1/1/509/PHP/MVC_pattern_uitgelegd)<br>
+[Guru99 - MVC Afbeelding](https://www.guru99.com/mvc-tutorial.html)<br>
+[Taniarascia - Voorbeeld Code](https://www.taniarascia.com/javascript-mvc-todo-app/)<br>
