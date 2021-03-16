@@ -5,13 +5,91 @@ Deze manier van werken wordt traditioneel gebruikt voor grafische gebruiksinterf
 ### Model
 De model is de centrale onderdeel van het patroon, ze vertegenwoordigen het datamodel. Het datamodel is de laag tussen de programmeertaal en de database. Binnen het model komen dus voornamelijk de functies die iets uit een database halen en er weer inzetten. (Het beheren van de gegevens, logica en regels van de applicatie)
 
+```js
+class Model {
+  constructor() {
+    // The state of the model, an array of todo objects, prepopulated with some data
+    this.todos = [
+      {id: 1, text: 'Run a marathon', complete: false},
+      {id: 2, text: 'Plant a garden', complete: false},
+    ]
+  }
+
+  addTodo(todoText) {
+    const todo = {
+      id: this.todos.length > 0 ? this.todos[this.todos.length - 1].id + 1 : 1,
+      text: todoText,
+      complete: false,
+    }
+
+    this.todos.push(todo)
+  }
+
+  // Map through all todos, and replace the text of the todo with the specified id
+  editTodo(id, updatedText) {
+    this.todos = this.todos.map((todo) =>
+      todo.id === id ? {id: todo.id, text: updatedText, complete: todo.complete} : todo,
+    )
+  }
+
+  // Filter a todo out of the array by id
+  deleteTodo(id) {
+    this.todos = this.todos.filter((todo) => todo.id !== id)
+  }
+
+  // Flip the complete boolean on the specified todo
+  toggleTodo(id) {
+    this.todos = this.todos.map((todo) =>
+      todo.id === id ? {id: todo.id, text: todo.text, complete: !todo.complete} : todo,
+    )
+  }
+}
+```
+
 ### View
 De view binnen het MVC patroon vertegenwoordigd de presentatie van de applicatie, de User Interface. Hoe data wordt gepresenteerd op het scherm / de website, Hoe verwerkte gegevens mooi en overzichtelijk wordt weergegeven hebben te maken met de view.
+
+```js
+class View {
+  constructor() {}
+
+  // Create an element with an optional CSS class
+  createElement(tag, className) {
+    const element = document.createElement(tag)
+    if (className) element.classList.add(className)
+
+    return element
+  }
+
+  // Retrieve an element from the DOM
+  getElement(selector) {
+    const element = document.querySelector(selector)
+
+    return element
+  }
+}
+```
 
 ### Controller
 De controller is de lijm die ervoor zorgt dat MVC samenkomen. De controller bestaat uit zogenaamde actions, die gelden als handlers (uitvoerders) van de aanvraag van de website bezoeker. Aan de hand van de action worden het juiste model en de juiste view opgespoord en gebruikt.
  
-Wanneer iemand naar de webapplicatie gaat, bepaalt het MVC-systeem aan de hand van de request URI van de bezoeker welke module en actie moeten worden aangeroepen. Acties worden beschreven in de controller die vervolgens het juiste model en de juiste view inlaadt. 
+Wanneer iemand naar de webapplicatie gaat, bepaalt het MVC-systeem aan de hand van de request URI van de bezoeker welke module en actie moeten worden aangeroepen. Acties worden beschreven in de controller die vervolgens het juiste model en de juiste view inlaadt.
+
+```js
+class Controller {
+  constructor(model, view) {
+    this.model = model
+    this.view = view
+
+    // Display initial todos
+    this.onTodoListChanged(this.model.todos)
+  }
+
+  onTodoListChanged = (todos) => {
+    this.view.displayTodos(todos)
+  }
+}
+```
 
 ![MVC-Visual](https://github.com/YunusEmreCMD/blokTech/blob/main/images/MVC-Visual.png)
 
