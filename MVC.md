@@ -2,6 +2,9 @@ Model – view – controller beter bekend als MVC is een software-ontwerp-patro
 Interne representaties van informatie wordt op deze manier gescheiden van manieren waarop informatie gepresenteerd en geaccepteerd wordt door de gebruiker.
 Deze manier van werken wordt traditioneel gebruikt voor grafische gebruiksinterfaces (GUI’s) en het ontwerpen van webapplicaties. Programmeertalen als JavaScript , Python , Perl , Object Pascal / Delphi , Ruby , PHP , Java , C # , Swift en Elixir maken gebruik van zo’n MVC-framework.
 
+
+![MVC-Visual](https://github.com/YunusEmreCMD/blokTech/blob/main/images/MVC-Visual.png)
+
 ### Model
 De model is de centrale onderdeel van het patroon, ze vertegenwoordigen het datamodel. Het datamodel is de laag tussen de programmeertaal en de database. Binnen het model komen dus voornamelijk de functies die iets uit een database halen en er weer inzetten. (Het beheren van de gegevens, logica en regels van de applicatie)
 
@@ -29,18 +32,6 @@ class Model {
   editTodo(id, updatedText) {
     this.todos = this.todos.map((todo) =>
       todo.id === id ? {id: todo.id, text: updatedText, complete: todo.complete} : todo,
-    )
-  }
-
-  // Filter a todo out of the array by id
-  deleteTodo(id) {
-    this.todos = this.todos.filter((todo) => todo.id !== id)
-  }
-
-  // Flip the complete boolean on the specified todo
-  toggleTodo(id) {
-    this.todos = this.todos.map((todo) =>
-      todo.id === id ? {id: todo.id, text: todo.text, complete: !todo.complete} : todo,
     )
   }
 }
@@ -90,8 +81,6 @@ class Controller {
   }
 }
 ```
-
-![MVC-Visual](https://github.com/YunusEmreCMD/blokTech/blob/main/images/MVC-Visual.png)
 
 ## In het kort
 > Het model is verantwoordelijk voor het beheer van de gegevens van de applicatie. Het ontvangt gebruikersinvoer van de controller.
