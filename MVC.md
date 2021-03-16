@@ -83,11 +83,12 @@ class Controller {
 ```
 
 ## In het kort
-> Het model is verantwoordelijk voor het beheer van de gegevens van de applicatie. Het ontvangt gebruikersinvoer van de controller.
 
-> De weergave geeft de presentatie van het model in een bepaald formaat weer.
+- Het model is verantwoordelijk voor het beheer van de gegevens van de applicatie. Het ontvangt gebruikersinvoer van de controller.
 
-> De controller reageert op de gebruikersinvoer en voert interacties uit op de datamodelobjecten. De controller ontvangt de invoer, valideert deze optioneel en geeft de invoer vervolgens door aan het model.
+- De weergave geeft de presentatie van het model in een bepaald formaat weer.
+
+- De controller reageert op de gebruikersinvoer en voert interacties uit op de datamodelobjecten. De controller ontvangt de invoer, valideert deze optioneel en geeft de invoer vervolgens door aan het model.
 
 
 ## Voordeel van MVC
