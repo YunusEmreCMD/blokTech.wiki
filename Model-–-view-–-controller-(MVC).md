@@ -28,3 +28,11 @@ Wanneer iemand naar de webapplicatie gaat, bepaalt het MVC-systeem aan de hand v
 De scheiding die ontstaat tussen programmalogica (controller), databasetransacties (model) en presentatielaag (view) geeft de programmeurs van een complexe webapplicatie een soort rode draad bij het onderhoud van het systeem en het oplossen van softwarefouten (bugs). Ingewikkelde webapplicaties kunnen uit wel duizenden regels programmeercode bestaan.
  
 Wanneer de programmeertechniek MVC wordt gebruikt, en programmeurs zijn bekend met het werken volgens Model View Controller, dan geeft dit een grote tijdswinst bij het oplossen van bugs en het toevoegen van functionaliteiten in de webapplicatie.
+
+
+## Bronnen
+
+[Wikipedia MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+[Jouw Informatie - MVC](https://software.jouwinformatie.nl/wat-is-mvc-model-view-controller.98.html)
+[Sitemasters - MVC](http://www.sitemasters.be/tutorials/1/1/509/PHP/MVC_pattern_uitgelegd)
+[Guru99 - MVC Afbeelding](https://www.guru99.com/mvc-tutorial.html)
