@@ -16,11 +16,11 @@ Wanneer iemand naar de webapplicatie gaat, bepaalt het MVC-systeem aan de hand v
 ![MVC-Visual](https://github.com/YunusEmreCMD/blokTech/blob/main/images/MVC-Visual.png)
 
 ## In het kort
-Het model is verantwoordelijk voor het beheer van de gegevens van de applicatie. Het ontvangt gebruikersinvoer van de controller.
+> Het model is verantwoordelijk voor het beheer van de gegevens van de applicatie. Het ontvangt gebruikersinvoer van de controller.
 
-De weergave geeft de presentatie van het model in een bepaald formaat weer.
+> De weergave geeft de presentatie van het model in een bepaald formaat weer.
 
-De controller reageert op de gebruikersinvoer en voert interacties uit op de datamodelobjecten. De controller ontvangt de invoer, valideert deze optioneel en geeft de invoer vervolgens door aan het model.
+> De controller reageert op de gebruikersinvoer en voert interacties uit op de datamodelobjecten. De controller ontvangt de invoer, valideert deze optioneel en geeft de invoer vervolgens door aan het model.
 
 
 ## Voordeel van MVC
