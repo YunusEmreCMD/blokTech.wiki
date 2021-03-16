@@ -13,6 +13,7 @@ De controller is de lijm die ervoor zorgt dat MVC samenkomen. De controller best
  
 Wanneer iemand naar de webapplicatie gaat, bepaalt het MVC-systeem aan de hand van de request URI van de bezoeker welke module en actie moeten worden aangeroepen. Acties worden beschreven in de controller die vervolgens het juiste model en de juiste view inlaadt. 
 
+![MVC-Visual](https://github.com/YunusEmreCMD/blokTech/blob/main/images/MVC-Visual.png)
 
 ## In het kort
 Het model is verantwoordelijk voor het beheer van de gegevens van de applicatie. Het ontvangt gebruikersinvoer van de controller.
