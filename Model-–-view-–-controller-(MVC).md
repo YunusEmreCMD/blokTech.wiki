@@ -2,13 +2,13 @@ Model – view – controller beter bekend als MVC is een software-ontwerp-patro
 Interne representaties van informatie wordt op deze manier gescheiden van manieren waarop informatie gepresenteerd en geaccepteerd wordt door de gebruiker.
 Deze manier van werken wordt traditioneel gebruikt voor grafische gebruiksinterfaces (GUI’s) en het ontwerpen van webapplicaties. Programmeertalen als JavaScript , Python , Perl , Object Pascal / Delphi , Ruby , PHP , Java , C # , Swift en Elixir maken gebruik van zo’n MVC-framework.
 
-## Model
+### Model
 De model is de centrale onderdeel van het patroon, ze vertegenwoordigen het datamodel. Het datamodel is de laag tussen de programmeertaal en de database. Binnen het model komen dus voornamelijk de functies die iets uit een database halen en er weer inzetten. (Het beheren van de gegevens, logica en regels van de applicatie)
 
-## View
+### View
 De view binnen het MVC patroon vertegenwoordigd de presentatie van de applicatie, de User Interface. Hoe data wordt gepresenteerd op het scherm / de website, Hoe verwerkte gegevens mooi en overzichtelijk wordt weergegeven hebben te maken met de view.
 
-## Controller
+### Controller
 De controller is de lijm die ervoor zorgt dat MVC samenkomen. De controller bestaat uit zogenaamde actions, die gelden als handlers (uitvoerders) van de aanvraag van de website bezoeker. Aan de hand van de action worden het juiste model en de juiste view opgespoord en gebruikt.
  
 Wanneer iemand naar de webapplicatie gaat, bepaalt het MVC-systeem aan de hand van de request URI van de bezoeker welke module en actie moeten worden aangeroepen. Acties worden beschreven in de controller die vervolgens het juiste model en de juiste view inlaadt. 
