@@ -107,3 +107,5 @@ Wanneer de programmeertechniek MVC wordt gebruikt, en programmeurs zijn bekend m
 [Sitemasters - MVC](http://www.sitemasters.be/tutorials/1/1/509/PHP/MVC_pattern_uitgelegd)
 
 [Guru99 - MVC Afbeelding](https://www.guru99.com/mvc-tutorial.html)
+
+[Taniarascia - Voorbeeld Code](https://www.taniarascia.com/javascript-mvc-todo-app/)
