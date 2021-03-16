@@ -33,6 +33,9 @@ Wanneer de programmeertechniek MVC wordt gebruikt, en programmeurs zijn bekend m
 ## Bronnen
 
 [Wikipedia MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+
 [Jouw Informatie - MVC](https://software.jouwinformatie.nl/wat-is-mvc-model-view-controller.98.html)
+
 [Sitemasters - MVC](http://www.sitemasters.be/tutorials/1/1/509/PHP/MVC_pattern_uitgelegd)
+
 [Guru99 - MVC Afbeelding](https://www.guru99.com/mvc-tutorial.html)
