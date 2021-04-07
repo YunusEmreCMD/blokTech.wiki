@@ -60,11 +60,14 @@ Ik heb enorm veel tutorials gezocht en veel artikelen lezen, alleen het mocht he
 ## Mongodb omzetten naar mongoose en de mongoose collections gebruiken. Waarom moet in .lean() gebruiken?
 
 .lean() zet de de objecten om naar eenvoudige JavaScript-objecten net als of je die in mongodb zou gebruiken. Dit betekent geen virtuals , getters, methoden , standaardinstellingen of document-middleware . Wat er aan functionaliteit wordt verloren, wordt gewonnen aan prestaties, lean() verwijdert bijna alle overhead van het gebruik van mangoose.
- 
+
+
+### wat ik gebruikte:  
 ```
 Const gebruikers = await db.collection('gebruikers').find({}, {}).toArray();
 ```
 
+### Wat het nu is: 
 ```
 const gebruikers = await gebruikersCollection.find({}).lean()
 ```
