@@ -84,7 +84,7 @@ Ik heb super lang vastgelopen bij het deployen van mij applicatie, ik heb ondert
 
 [https://www.youtube.com/watch?v=3tK9qIdoJ6I&t=34s&ab_channel=GAURAVSUNILAGARWAL14BCE0127](https://www.youtube.com/watch?v=3tK9qIdoJ6I&t=34s&ab_channel=GAURAVSUNILAGARWAL14BCE0127)
 
-[https://www.youtube.com/watch?v=MxfxiR8TVNU&t=194s&ab_channel=JonnyKalambay](vhttps://www.youtube.com/watch?v=MxfxiR8TVNU&t=194s&ab_channel=JonnyKalambay)
+[https://www.youtube.com/watch?v=MxfxiR8TVNU&t=194s&ab_channel=JonnyKalambay](https://www.youtube.com/watch?v=MxfxiR8TVNU&t=194s&ab_channel=JonnyKalambay)
 
 [https://www.youtube.com/watch?v=c4_xPM7zSAY&t=523s&ab_channel=KrisFoster ](https://www.youtube.com/watch?v=c4_xPM7zSAY&t=523s&ab_channel=KrisFoster )
 
