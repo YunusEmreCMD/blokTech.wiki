@@ -26,7 +26,7 @@ Ik had de objecten niet omgezet, waardoor deze niet herkend werden. Ik heb dit o
 
 ***
 
-## Welke node schema types zijn er? en welke moet ik gebruiken voor een de “CV” (file)?
+## Welke node schema data types zijn er? en welke moet ik gebruiken voor een de “CV” (file)?
 
 Ik zal zowel String als Buffer gebruiken, Buffer is een efficiëntere manier om het op te slaan met betrekking tot ruimte / snelheid, dus daarom heb ik deze gebruikt.
 
