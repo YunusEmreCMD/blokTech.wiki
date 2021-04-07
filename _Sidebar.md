@@ -47,7 +47,6 @@
 * [Ideas & Concept](https://github.com/YunusEmreCMD/blokTech/wiki/Ideas-&-Concept)
 * [Requirments](https://github.com/YunusEmreCMD/blokTech/wiki/Requirement-list)
 * [Features](https://github.com/YunusEmreCMD/blokTech/wiki/Features)
-* Designing & Styling
 * [Wireframes & Prototype](https://github.com/YunusEmreCMD/blokTech/wiki/Wireframes-&-Prototype)
 
 
@@ -64,4 +63,4 @@
 
 ### Meta :bookmark_tabs:
 
-*[Bronnen](https://github.com/YunusEmreCMD/blokTech/wiki/bronnen)
+* [Bronnen](https://github.com/YunusEmreCMD/blokTech/wiki/bronnen)
