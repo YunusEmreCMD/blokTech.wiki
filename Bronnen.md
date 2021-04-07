@@ -8,9 +8,9 @@ Ja ik kan deze gebruiken, zolang deze niet globaal wordt gedeclareerd en ergens 
 
 ## Ik kan de mongoose schema’s niet gebruiken:
 
-```js
+`js
 Handlebars: Access has been denied to resolve the property "voornaam" because it is not an "own property" of its parent.
-```
+`
  
 [https://dev.to/abourass/how-to-solve-the-own-property-issue-in-handlebars-with-mongoose-2l7c](https://dev.to/abourass/how-to-solve-the-own-property-issue-in-handlebars-with-mongoose-2l7c)`
 
