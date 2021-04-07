@@ -55,24 +55,37 @@ Ik heb enorm veel tutorials gezocht en veel artikelen lezen, alleen het mocht he
 
 .lean() zet de de objecten om naar eenvoudige JavaScript-objecten net als of je die in mongodb zou gebruiken. Dit betekent geen virtuals , getters, methoden , standaardinstellingen of document-middleware . Wat er aan functionaliteit wordt verloren, wordt gewonnen aan prestaties, lean() verwijdert bijna alle overhead van het gebruik van mangoose.
  
-Const gebruikers = await db.collection('gebruikers').find({}, {}).toArray();   
+````
+Const gebruikers = await db.collection('gebruikers').find({}, {}).toArray();
+```
+
+```
 const gebruikers = await gebruikersCollection.find({}).lean()
+```
 
 https://thecodebarbarian.com/mongoose-4.11-lean-virtuals.html#:~:text=The%20lean()%20function%20tells,none%20of%20the%20mongoose%20magic. 
- 
-Deployen
+
+***
+
+## Deployen
+
 Ik heb super lang vastgelopen bij het deployen van mij applicatie, ik heb ondertussen wel alle foutmeldingen gezien. Ik heb ook andere studenten geholpen met deployen, omdat ik alle foutmeldingen al had gezien. Ondanks het super lang te hebben vastgelopen, heb ik wel enorm veel geleerd, en gaat het de volgende keer in 1x goed.
 
-https://devcenter.heroku.com/articles/git
-https://www.youtube.com/watch?v=3tK9qIdoJ6I&t=34s&ab_channel=GAURAVSUNILAGARWAL14BCE0127
-https://www.youtube.com/watch?v=MxfxiR8TVNU&t=194s&ab_channel=JonnyKalambay
-https://www.youtube.com/watch?v=c4_xPM7zSAY&t=523s&ab_channel=KrisFoster 
+[https://devcenter.heroku.com/articles/git](https://devcenter.heroku.com/articles/git)
 
+[https://www.youtube.com/watch?v=3tK9qIdoJ6I&t=34s&ab_channel=GAURAVSUNILAGARWAL14BCE0127](https://www.youtube.com/watch?v=3tK9qIdoJ6I&t=34s&ab_channel=GAURAVSUNILAGARWAL14BCE0127)
 
-Ik kon geen competenties en skills opslaan in mijn schema
+[https://www.youtube.com/watch?v=MxfxiR8TVNU&t=194s&ab_channel=JonnyKalambay](vhttps://www.youtube.com/watch?v=MxfxiR8TVNU&t=194s&ab_channel=JonnyKalambay)
+
+[https://www.youtube.com/watch?v=c4_xPM7zSAY&t=523s&ab_channel=KrisFoster ](https://www.youtube.com/watch?v=c4_xPM7zSAY&t=523s&ab_channel=KrisFoster )
+
+***
+
+## Ik kon geen competenties en skills opslaan in mijn schema
+
 Ik had niet de juiste type gebruikt, ik gebruikte de data type “String’, maar dit moet uiteraard een “Array” zijn. Omdat het meerdere objecten zijn. 
 
-https://mongoosejs.com/docs/schematypes.html 
+[https://mongoosejs.com/docs/schematypes.html ](https://mongoosejs.com/docs/schematypes.html )
 
 ***
 
