@@ -5,6 +5,7 @@ Ja ik kan deze gebruiken, zolang deze niet globaal wordt gedeclareerd en ergens 
 
 [https://www.w3schools.com/js/js_const.asp ](https://www.w3schools.com/js/js_const.asp )
 
+***
 
 ## Ik kan de mongoose schema’s niet gebruiken:
 
