@@ -8,7 +8,7 @@ Ja ik kan deze gebruiken, zolang deze niet globaal wordt gedeclareerd en ergens 
 
 ## Ik kan de mongoose schema’s niet gebruiken:
 
-```js
+```
 Handlebars: Access has been denied to resolve the property "voornaam" because it is not an "own property" of its parent.
 ```
  
