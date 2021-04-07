@@ -64,6 +64,4 @@
 
 ### Meta :bookmark_tabs:
 
-* Feedback
-* Resources
-
+*[Bronnen](https://github.com/YunusEmreCMD/blokTech/wiki/bronnen)
