@@ -61,7 +61,7 @@ Ik heb enorm veel tutorials gezocht en veel artikelen lezen, alleen het mocht he
 
 .lean() zet de de objecten om naar eenvoudige JavaScript-objecten net als of je die in mongodb zou gebruiken. Dit betekent geen virtuals , getters, methoden , standaardinstellingen of document-middleware . Wat er aan functionaliteit wordt verloren, wordt gewonnen aan prestaties, lean() verwijdert bijna alle overhead van het gebruik van mangoose.
  
-````
+```
 Const gebruikers = await db.collection('gebruikers').find({}, {}).toArray();
 ```
 
