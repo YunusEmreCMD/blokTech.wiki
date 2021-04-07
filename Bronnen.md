@@ -18,6 +18,8 @@ Handlebars: Access has been denied to resolve the property "voornaam" because it
 [https://stackoverflow.com/questions/59690923/handlebars-access-has-been-denied-to-resolve-the-property-from-because-it-is ](https://stackoverflow.com/questions/59690923/handlebars-access-has-been-denied-to-resolve-the-property-from-because-it-is )
 
 
+***
+
 ## Welke node schema types zijn er? en welke moet ik gebruiken voor een de “CV” (file)?
 
 Ik zal zowel String als Buffer gebruiken, Buffer is een efficiëntere manier om het op te slaan met betrekking tot ruimte / snelheid, dus daarom heb ik deze gebruikt.
@@ -26,6 +28,7 @@ Ik zal zowel String als Buffer gebruiken, Buffer is een efficiëntere manier om 
 
 [https://mongoosejs.com/docs/schematypes.html ](https://mongoosejs.com/docs/schematypes.html )
 
+***
 
 ## Hoe kan ik een filter functie maken?
 
@@ -45,7 +48,7 @@ Ik heb enorm veel tutorials gezocht en veel artikelen lezen, alleen het mocht he
 
 
 
-
+***
 
 
 ## Mongodb omzetten naar mongoose en de mongoose collections gebruiken. Waarom moet in .lean() gebruiken?
@@ -71,7 +74,7 @@ Ik had niet de juiste type gebruikt, ik gebruikte de data type “String’, maa
 
 https://mongoosejs.com/docs/schematypes.html 
 
-
+***
 
 ## Sass onderzoek naar gebruik, opmaak mappenstructuur en hoe te gebruiken in node.js ?
 
