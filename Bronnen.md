@@ -12,12 +12,12 @@ Ja ik kan deze gebruiken, zolang deze niet globaal wordt gedeclareerd en ergens 
 
 ## Ik kan de mongoose schema’s niet gebruiken:
 
-### Error: die ik steeds krijg
+### Error: die ik steeds kreeg
 ```
 Handlebars: Access has been denied to resolve the property "voornaam" because it is not an "own property" of its parent.
 ```
 
-Ik had de objecten niet omgezet, waardoor deze niet herkend werden. Ik heb dit opgelost door .lean() te gebruiken
+Ik had de objecten niet omgezet, waardoor deze niet herkend werden. Ik heb dit opgelost door .lean() / .toObject() te gebruiken
  
 [https://dev.to/abourass/how-to-solve-the-own-property-issue-in-handlebars-with-mongoose-2l7c](https://dev.to/abourass/how-to-solve-the-own-property-issue-in-handlebars-with-mongoose-2l7c)`
 
