@@ -1,6 +1,9 @@
 # Back-end bronnen en errors
 
-Kan ik const gebruiken op de manier hoe ik het nu gebruik?
+***
+
+## Kan ik const gebruiken op de manier hoe ik het nu gebruik?
+
 Ja ik kan deze gebruiken, zolang deze niet globaal wordt gedeclareerd en ergens anders de waarde wordt aangepast in de zelfde scope. 
 
 [https://www.w3schools.com/js/js_const.asp ](https://www.w3schools.com/js/js_const.asp )
