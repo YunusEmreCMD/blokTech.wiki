@@ -98,6 +98,41 @@ Ik had niet de juiste type gebruikt, ik gebruikte de data type “String’, maa
 
 ***
 
+## Hoe kan ik mijn 404 pagina stylen?
+
+
+### Wat ik eerst had:
+
+```js
+app.use(function (req, res, next) {
+  res.status(404).send("Sorry ik heb niks kunnen vinden");
+});
+```
+
+### Wat ik er daarna van had gemaakt:
+
+```js
+app.use((req, res, next) => {
+  res.render('404', {
+    paginaClass: "vier04"
+  });
+})
+```
+
+Ik had geen `.res.status(404)` gebruikt, en dit is wel een vereiste voor een 404 pagina. `.res.status` zet de HTTP status voor voor de reactie terug van de website.
+
+
+### Wat ik nu heb:
+
+```js
+app.use(function (req, res, next) {
+  res.status(404).render('404');
+});
+```
+
+[https://www.geeksforgeeks.org/express-js-res-status-function/](https://www.geeksforgeeks.org/express-js-res-status-function/)
+
+
 ## Sass onderzoek naar gebruik, opmaak mappenstructuur en hoe te gebruiken in node.js ?
 
 [https://www.youtube.com/watch?v=Zz6eOVaaelI&t=785s&ab_channel=DevEd ](https://www.youtube.com/watch?v=Zz6eOVaaelI&t=785s&ab_channel=DevEd )
